@@ -280,10 +280,22 @@ function diagramTable(diagram) {
   const heads = diagram.cols.map(col => '<th scope="col">'+e(col)+'</th>').join('');
   const rows = diagram.rows.map(([label, ...cells],row) => '<tr>'+
     (hasRowLabels ? '<th scope="row">'+e(label)+'</th>' : '')+
-    cells.map((cell,col) => '<td'+(diagram.highlight?.[0]===row && diagram.highlight[1]===col?' class="changed-cell"':'')+'>'+e(cell)+'</td>').join('')+'</tr>').join('');
+    cells.map((cell,col) => {
+      const style=diagram.highlight?.[0]===row && diagram.highlight[1]===col?'changed-cell':
+        diagram.cells && String(cell).includes('패딩')?'padding-cell':diagram.cellRoles?.[row]?.[col]||'';
+      return '<td'+(style?' class="'+e(style)+'"':'')+'>'+e(cell)+'</td>';
+    }).join('')+'</tr>').join('');
   return '<figure class="book-diagram'+(diagram.cells?' memory-diagram':'')+'"><figcaption>'+e(diagram.title)+'</figcaption>'+
     '<div class="book-table-scroll" tabindex="0" role="region" aria-label="'+e(diagram.title)+'"><table><thead><tr>'+
     (hasRowLabels?'<td></td>':'')+heads+'</tr></thead><tbody>'+rows+'</tbody></table></div><p>'+e(diagram.note)+'</p></figure>';
+}
+
+function sequenceDiagram(sequence) {
+  if (!sequence) return '';
+  const e=escapeHtml;
+  return '<figure class="protocol-flow"><figcaption>'+e(sequence.title)+'</figcaption><ol>'+sequence.steps.map(([from,to,data,purpose])=>
+    '<li><div class="protocol-message"><b>'+e(from)+'</b><span class="protocol-arrow"><span>'+e(data)+'</span></span><b>'+e(to)+'</b></div><p>'+e(purpose)+'</p></li>'
+  ).join('')+'</ol></figure>';
 }
 
 function walkItem([kind, label, value, tag]) {
@@ -405,7 +417,7 @@ function renderBook() {
     '<details class="book-term-index"><summary>정보보호론 전체 용어 찾기</summary><label>찾을 말 <input id="book-term-query" type="search" placeholder="예: 인증, MAC"></label><small id="book-term-count" aria-live="polite"></small><dl id="book-term-results"></dl></details>' : '';
   const sections={
     read:['원리와 그림',termIndex+'<div class="book-easy"><h4>'+e(lesson.lead)+'</h4><p>'+e(lesson.story)+'</p></div>'+
-    (prerequisites.length?'<div>먼저 읽으면 좋은 절 '+prerequisites.map(lessonButton).join('')+'</div>':'')+walkthrough(lesson.walkthrough)+
+    (prerequisites.length?'<div>먼저 읽으면 좋은 절 '+prerequisites.map(lessonButton).join('')+'</div>':'')+walkthrough(lesson.walkthrough)+sequenceDiagram(lesson.sequence)+
     '<details class="book-extend"'+(local.readerPass==='read'?' open':'')+'><summary>'+e(lesson.expand)+'</summary>'+lesson.diagrams.map(diagramTable).join('')+'</details>'+
     readerLab(lesson.id)],
     organize:['개념 정리',formal+(lesson.advanced?.length?'<details><summary>심화 · 변형 문제 대비</summary>'+lesson.advanced.map(s=>'<p>'+e(s)+'</p>').join('')+'</details>':'')],
@@ -436,8 +448,7 @@ function openStudyQuestion(q) {
   dialog.showModal();
   dialog.scrollTop = 0;
 }
-function attachBookEvents() {
-  const dialog = $('#book-dialog');
+function attachMenuControls() {
   for (const [id,collapsed] of [['hide-contents',true],['show-contents',false]]) {
     $('#'+id).addEventListener('click',()=>{
       local.contentsCollapsed=collapsed;saveLocal();syncReader();
@@ -450,6 +461,11 @@ function attachBookEvents() {
       $(collapsed?'#show-menu':'#hide-menu').focus();
     });
   }
+  syncReader();
+}
+
+function attachBookEvents() {
+  const dialog = $('#book-dialog');
   $('#book-focus').addEventListener('click',()=>{local.readerFocus=!local.readerFocus;saveLocal();syncReader();});
   $('#book-pass').addEventListener('change',event=>{local.readerPass=event.target.value;saveLocal();renderBook();});
   $('#book-lesson').addEventListener('input',event=>{if(event.target.closest('.reader-lab')) updateReaderLab();});
@@ -650,4 +666,5 @@ async function main(){
   attachEvents();updateDetailOptions();openLocation();
   window.addEventListener('hashchange',openLocation);
 }
+attachMenuControls();
 main();

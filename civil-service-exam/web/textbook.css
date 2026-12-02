@@ -1,8 +1,13 @@
 .book-cover, .book-layout { --book-accent: #235e65; --book-line: #d9e2e3; }
 .main { min-width:0; }
 .reading-book .main {max-width:none;align-self:flex-start;margin-block:0;}
-.reader-column {min-width:0;}
-.menu-control { display:none; background:white; border:1px solid #b7c6ce; color:#30495a; border-radius:6px; padding:7px 12px; }
+.reader-column {min-width:0;position:relative;}
+.page-heading,.contents-heading {display:flex;align-items:center;gap:10px;}
+.contents-heading {justify-content:space-between;padding:0 4px 7px 12px;}
+.book-contents .contents-heading h3 {margin:0;}
+.menu-control {display:none;flex:none;align-items:center;justify-content:center;width:32px;height:32px;padding:0;background:transparent;border:0;color:#536b77;border-radius:7px;}
+.menu-control:hover {color:#143f49;background:#e9f1f1;}
+.menu-control:focus-visible {outline:2px solid #347b81;outline-offset:2px;}
 .reader-toolbar,.reader-actions,.section-jumps,.lab-controls {display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:12px 0;}
 .reader-toolbar {justify-content:space-between;}
 .reader-toolbar label,.lab-controls label {display:flex; align-items:center; gap:8px;}
@@ -24,16 +29,19 @@
 .reader-focus .book-layout {grid-template-columns:minmax(0,1fr);}
 .reader-focus .main {align-self:flex-start;margin-block:0;}
 @media screen and (min-width:721px) {
-  #hide-menu {display:block;align-self:flex-end;margin-bottom:10px;}
+  .sidebar .brand {padding-inline:2px;gap:7px;}
+  #hide-menu {display:inline-flex;margin-left:auto;}
   .menu-collapsed .sidebar {display:none;}
-  .menu-collapsed #show-menu {display:inline-block;margin-bottom:12px;}
+  .menu-collapsed #show-menu {display:inline-flex;}
 }
 @media screen and (min-width:991px) {
   body:not(.reader-focus) .book-layout {grid-template-columns:minmax(155px,215px) minmax(0,1fr);}
   .reader-focus .book-layout {grid-template-columns:minmax(0,1fr);}
   body.contents-collapsed .book-layout {grid-template-columns:minmax(0,1fr);}
   .contents-collapsed .book-contents {display:none;}
-  #hide-contents,.contents-collapsed:not(.reader-focus) #show-contents {display:block;margin:0 8px 12px;}
+  #hide-contents,.contents-collapsed:not(.reader-focus) #show-contents {display:inline-flex;}
+  #show-contents {position:absolute;top:clamp(18px,3.5vw,42px);left:clamp(18px,3.5vw,42px);}
+  .contents-collapsed:not(.reader-focus) #book-lesson > header {padding-left:42px;}
 }
 @media print {.reader-toolbar,.reader-actions,.section-jumps,.menu-control {display:none!important;}}
 .book-picker { display:flex; flex-wrap:wrap; align-items:end; gap:8px 16px; margin-bottom:12px; }
@@ -79,6 +87,19 @@
 .memory-diagram tbody td { font-family: ui-monospace,Consolas,monospace; color: #164c51; font-size: 1.12rem; font-weight: 700; }
 .book-diagram p { font-size: .9rem; margin-top: 10px; color: #395454; }
 .memory-diagram td.changed-cell { background: #d1eae3; border: 2px solid #286d62; }
+.memory-diagram td.padding-cell {background:repeating-linear-gradient(135deg,#f6f5f1,#f6f5f1 4px,#e7e5dd 4px,#e7e5dd 6px);color:#45453d;}
+.memory-diagram td.sign-bit {background:#ffe1b1;color:#603c18;}
+.memory-diagram td.exponent-bit {background:#d4e7fa;color:#1e4360;}
+.memory-diagram td.selected-byte {background:#d1eae3;border-color:#468373;}
+.protocol-flow {margin:20px 0; padding:clamp(12px,2vw,22px); border-radius:10px;background:#f0f6f5;}
+.protocol-flow figcaption {font-weight:750;}
+.protocol-flow ol {padding-left:1.6em;}
+.protocol-flow li {padding:9px 0;}
+.protocol-message {display:grid;grid-template-columns:minmax(3em,1fr) minmax(4em,2fr) minmax(3em,1fr);align-items:end;gap:6px;text-align:center;}
+.protocol-message b {background:white;border:1px solid #adcac3;border-radius:6px;padding:4px;font-size:.95rem;}
+.protocol-arrow {border-bottom:2px solid #307267;position:relative;align-self:center;color:#234e48;font-size:.87rem;padding-bottom:3px;}
+.protocol-arrow::after {content:"";position:absolute;right:0;bottom:-5px;border:solid #307267;border-width:0 2px 2px 0;padding:3px;transform:rotate(-45deg);}
+.book-lesson .protocol-flow li p {margin-top:5px;}
 .book-lesson dl { margin: 0; }
 .book-lesson dt { margin: 14px 0 1px; font-weight: 700; }
 .book-lesson dd { margin: 0; color: #40535a; }

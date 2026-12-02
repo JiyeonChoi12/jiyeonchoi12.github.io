@@ -1956,6 +1956,1338 @@
       }
     ]
   },
+  "2776526244:8": {
+    "lessonIds": [
+      "memory",
+      "cache"
+    ],
+    "prerequisite": "휘발성은 전원이 끊겼을 때 정보가 사라지는 성질이다. 읽는 방식과는 다른 분류다.",
+    "trap": "ㄹ의 EPROM은 내용을 지우고 다시 쓰는 ROM 계열이다. ‘ROM’이 들어간다고 어떤 상황에서도 다시 쓸 수 없다는 뜻은 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ㄱ은 NAND·NOR 플래시 구분, ㄴ은 통상 SRAM의 빠른 접근을 맞게 말하지만 옳은 ㄹ이 빠졌다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "ㄴ은 맞지만 ㄷ은 틀리다. ROM 계열은 전원이 없어도 내용을 보존한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ㄹ은 맞지만 ㄷ은 틀리며 맞는 ㄱ·ㄴ을 포함하지 않는다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "ㄱ·ㄴ·ㄹ이 맞다. UV-EPROM은 자외선으로 지운 후 다시 프로그램할 수 있다."
+      }
+    ]
+  },
+  "2776526244:18": {
+    "lessonIds": [
+      "ds-sort",
+      "pl-python"
+    ],
+    "prerequisite": "분할은 맨 끝 원소를 피벗으로 두고 왼쪽의 큰 값과 오른쪽의 작은 값을 찾는다. 두 포인터가 만나면 그 자리와 끝을 바꾼다.",
+    "trap": "문제에 주어진 분할 코드를 따라가야 한다. 단지 피벗 왼쪽 값이 작다는 조건만 검사하면 불가능한 중간 상태를 고를 수 없다.",
+    "steps": [
+      "첫 피벗 17로 7 3 2 11 13 5 17 19가 된다.",
+      "왼쪽 여섯 값의 피벗 5로 2 3 5 11 13 7 17 19가 된다.",
+      "11 13 7에서 피벗 7을 처리하면 7 13 11, 이어서 11 13으로 정렬된다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "피벗 7을 제자리에 놓은 직후의 중간 상태다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "부분 배열 11 13 7에서 피벗 7은 맨 왼쪽 11과 자리를 바꾼다. 11 7 13 상태를 거치지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "두 번째 피벗 5를 제자리에 놓은 직후에 나온다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "첫 피벗 17을 배치한 직후에 나온다."
+      }
+    ]
+  },
+  "7e9ba292c3:4": {
+    "lessonIds": [
+      "tls",
+      "sec-hash"
+    ],
+    "prerequisite": "레코드는 전송을 위해 나눈 데이터 조각이다. MAC은 조각 내용의 변경을 찾아내는 키 있는 인증값이다.",
+    "trap": "이 문제는 역사적 SSLv3 송신 절차를 묻는다. TLS 1.3의 AEAD 레코드에 이 순서를 그대로 적용하지 않는다.",
+    "steps": [
+      "데이터를 먼저 조각으로 나눈다.",
+      "조각별로 선택적으로 압축하고 MAC을 붙인다.",
+      "그 결과를 암호화해 레코드 헤더와 함께 보낸다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "단편화가 암호화 뒤로 밀렸다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "단편화가 뒤로 밀렸고 MAC도 암호화 뒤에 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "단편화·선택적 압축·MAC·암호화·헤더 순서가 맞다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "암호화 전의 압축과 MAC 추가가 뒤로 밀렸다."
+      }
+    ]
+  },
+  "7e9ba292c3:5": {
+    "lessonIds": [
+      "isms",
+      "common-criteria"
+    ],
+    "prerequisite": "조직이 위험을 관리하는 체계를 심사하는 일과 특정 제품의 기능·보증을 평가하는 일은 다르다.",
+    "trap": "어떤 보안 기능이 좋은 제품인지가 아니라 조직 차원의 정보보호 관리체계 인증을 묻는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "CC는 정보기술 제품 등의 보안 기능과 보증을 평가하는 공통평가기준이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "ITSEC은 유럽의 과거 정보기술 보안 평가 기준이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "TCSEC은 미국의 과거 신뢰 컴퓨터 시스템 평가 기준이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "ISO/IEC 27001은 정보보호 관리체계의 수립·운영·개선 요구사항을 규정하는 인증 기준이다."
+      }
+    ]
+  },
+  "7e9ba292c3:6": {
+    "lessonIds": [
+      "web-session",
+      "audit-log"
+    ],
+    "prerequisite": "세션은 주체 간 상호작용이 이어지는 동안 유지하는 접속 상태다.",
+    "trap": "‘활성화된 접속’의 생성·유지·종료를 맡는 기능을 찾는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "세션 관리는 접속 상태의 식별, 유효시간 관리, 종료 등을 다룬다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "권한 관리는 허용할 자원과 작업의 범위를 정한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "로그 관리는 사건 기록의 수집·보관·점검을 다룬다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "취약점 관리는 약점의 식별·우선순위 평가·조치를 다룬다."
+      }
+    ]
+  },
+  "7e9ba292c3:11": {
+    "lessonIds": [
+      "evidence"
+    ],
+    "prerequisite": "문제는 2026년 4월 시험이 특정한 대검찰청 예규 제2장의 원칙을 묻는다.",
+    "trap": "증거를 안전하게 보관할 의무와 당시 예규에 열거한 기본원칙의 명칭은 구별한다. 2026년 10월 2일 이후 공소청의 후속 예규와 경과조치는 따로 확인한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "당시 예규는 전자정보의 압수·수색·검증 시 적법한 절차를 준수하도록 정했다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "증거 처리 과정의 신뢰성을 유지하는 것은 해당 기본원칙이다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "기밀성 보호가 중요하더라도 이 보기는 당시 제2장이 열거한 기본원칙의 명칭에 들지 않는다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "증거가 원본과 동일한지 재현·검증할 수 있게 수집·분석·관리하는 원본성 원칙이 있다."
+      }
+    ]
+  },
+  "7e9ba292c3:12": {
+    "lessonIds": [
+      "isms",
+      "sec-risk"
+    ],
+    "prerequisite": "조직이 보안을 관리하려면 운영할 기반을 세우고 위험을 분석한 다음 대책을 실행하고 결과를 점검해 고친다.",
+    "trap": "PDCA의 네 영문자와 네 세부 분야가 일대일로 같은 뜻이라는 전제보다 실제 인증기준의 분야 배열을 먼저 확인한다.",
+    "steps": [
+      "1.1 관리체계 기반 마련 → 1.2 위험관리 → 1.3 관리체계 운영 → 1.4 관리체계 점검 및 개선 순이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "기반 마련을 가장 뒤에 두었다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "기반 마련 전 위험관리를 첫째로 두었다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "기반 마련, 위험관리, 운영, 점검 및 개선 순이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "위험 평가와 처리보다 운영을 먼저 배치했다."
+      }
+    ]
+  },
+  "7e9ba292c3:16": {
+    "lessonIds": [
+      "isms",
+      "privacy-lifecycle"
+    ],
+    "prerequisite": "ISMS-P의 세 영역은 관리체계 수립 및 운영, 보호대책 요구사항, 개인정보 처리단계별 요구사항이다.",
+    "trap": "내용이 보호와 연관되어도 인증기준 분류에서 2번 영역인지 3번 영역인지 확인한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "정보주체 권리보호는 개인정보 처리단계별 요구사항 3.5에 속한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "재해복구는 보호대책 요구사항 2.12에 속한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "외부자 보안은 보호대책 요구사항 2.3에 속한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "정책·조직·자산 관리는 보호대책 요구사항 2.1에 속한다."
+      }
+    ]
+  },
+  "7e9ba292c3:17": {
+    "lessonIds": [
+      "ipsec",
+      "sec-keys"
+    ],
+    "prerequisite": "AH와 ESP는 IP 계층의 보안 프로토콜이다. 기밀성을 제공하려면 본문을 암호화해야 한다.",
+    "trap": "키를 협상할 때의 방식과 실제 트래픽을 대량 암호화하는 방식을 분리해서 읽는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "AH는 기밀성을 제공하지 않으며 공개키로 패킷 본문을 암호화하는 설명도 맞지 않는다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "대칭키라는 부분은 맞지만 AH는 본문 암호화 기능이 없다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ESP는 맞지만 트래픽 암호화에는 대칭키 암호를 쓴다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "ESP가 기밀성을 제공하도록 설정되었을 때 협상된 대칭키 알고리즘으로 본문을 보호한다."
+      }
+    ]
+  },
+  "7e9ba292c3:18": {
+    "lessonIds": [
+      "privacy-lifecycle"
+    ],
+    "prerequisite": "개인정보 보호법 제7조의2의 보호위원회 위원 자격은 직역과 경력 연수를 짝으로 확인한다.",
+    "trap": "교수 요건은 부교수 이상 5년과 개인정보 관련 분야 전문지식이다. 보호업무 경력 3년과 숫자를 섞지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "공공기관·단체의 추천과 개인정보 보호 업무 3년 이상을 충족한 사람이 포함된다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "개인정보 보호 업무를 담당하는 3급 이상 공무원 경력이 있는 사람이 포함된다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "판사·검사·변호사 직의 경력은 10년 이상이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "부교수 이상 3년으로는 해당 호의 요건을 채우지 못한다.",
+        "correction": "해당 분야 전문지식이 있고 법이 정한 대학에서 부교수 이상으로 5년 이상 재직 중이거나 재직했던 사람이다."
+      }
+    ]
+  },
+  "7e9ba292c3:19": {
+    "lessonIds": [
+      "privacy-lifecycle"
+    ],
+    "prerequisite": "자신의 개인정보를 열람할 권리와 처리자가 개인정보를 수집·이용할 수 있는 근거는 서로 다른 조문이다.",
+    "trap": "법 제35조제4항의 열람 제한과 제15조제1항의 수집·이용 근거를 섞은 선지를 찾는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "법률에 따라 열람이 금지·제한되는 경우는 제35조제4항의 사유다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "다른 사람의 재산이나 그 밖의 이익을 부당하게 침해할 우려는 열람 제한·거절 사유에 든다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "공공기관의 조세 부과·징수·환급 업무에 중대한 지장을 초래하는 경우가 열거되어 있다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "처리자의 정당한 이익이 명백하게 우선한다는 요건은 수집·이용 근거에 나온다.",
+        "correction": "그 사정만으로 제35조제4항에 따른 열람 제한 사유가 되지는 않는다."
+      }
+    ]
+  },
+  "7e9ba292c3:20": {
+    "lessonIds": [
+      "isms",
+      "sec-idps"
+    ],
+    "prerequisite": "보안관제는 정보통신망에서 침해 징후를 지속적으로 탐지하고 대응하는 업무다. 전문기업의 지정 기준은 인력·자본·수행능력으로 나눠 본다.",
+    "trap": "시험 당시의 공고와 확정답안에 따라 판정한다. 실제 지정 신청 단계에서는 KISA의 해당 시점 공고와 첨부 기준을 다시 확인한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "법인이 설립된 뒤 반드시 5년을 기다려야 한다는 내용은 제시한 지정기준에 없다.",
+        "correction": "공고의 기술인력·자기자본·수행능력 심사 기준을 확인한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "자기자본 기준 20억 원 이상에 해당한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "보안관제 수행능력 평가기준에 따른 심사 점수 기준이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "기술인력의 총원과 등급별 최소 인원을 함께 충족해야 한다."
+      }
+    ]
+  },
+  "a1937611ba:17": {
+    "lessonIds": [
+      "tls"
+    ],
+    "prerequisite": "SSL의 레코드는 상위 계층 메시지를 조각으로 나누어 보호하고 전송하는 단위다.",
+    "trap": "역사적인 SSL의 압축·MAC 순서와 현재 TLS 1.3 레코드 보호를 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "경고 프로토콜은 오류 상태나 연결 종료 등 경고 메시지를 전달한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "레코드 프로토콜이 단편화와 선택적 압축, MAC 추가, 암호화 등을 수행했다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "핸드셰이크는 통신 조건을 협상하고 상대를 인증하며 키를 정하는 절차다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "암호 명세 변경 메시지는 협상된 보호 상태로 전환함을 알리는 역할이었다."
+      }
+    ]
+  },
+  "63f108647d:6": {
+    "lessonIds": [
+      "sec-kerberos",
+      "sec-cert"
+    ],
+    "prerequisite": "인증 프로토콜마다 검증자가 알아야 할 키와 교환하는 증거가 다르다. Kerberos의 서비스 티켓은 서비스가 열어 확인한다.",
+    "trap": "서비스 티켓과 클라이언트에게 별도로 전달하는 세션키를 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "S/Key 계열 일회용 암호는 일방향 해시를 반복한 연결 구조를 이용한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "공개키 기반 인증은 검증할 대상의 공개키와 그 키가 누구 것인지 신뢰할 근거가 필요하다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "영지식 증명은 비밀값 자체를 넘기지 않고 어떤 명제가 성립함을 증명하는 방법이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "서비스 티켓은 사용자의 공개키로 감싸지 않는다.",
+        "correction": "기본 Kerberos에서 TGS가 발급한 서비스 티켓은 대상 서비스와 KDC가 공유하는 장기 키로 보호한다."
+      }
+    ]
+  },
+  "b94d52b1e4:6": {
+    "lessonIds": [
+      "sec-kerberos"
+    ],
+    "prerequisite": "KDC는 신뢰하는 제삼자로서 사용자와 서비스가 서로 사용할 세션키를 티켓 절차로 전달한다.",
+    "trap": "티켓의 수명, 인증자의 시각, 재전송 캐시, 요청·응답을 대응시키는 nonce의 역할을 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "Kerberos는 네트워크의 신뢰하기 어려운 통신 경로에서 인증을 수행하기 위한 프로토콜이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "KDC는 클라이언트와 서비스가 사용할 세션키를 나누어 줄 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "애플리케이션이 세션키를 사용하는 보호 방식을 선택하면 데이터의 기밀성을 제공할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "버전 5의 KDC 요청에는 nonce가 있다.",
+        "correction": "V5는 nonce로 요청과 응답을 연결하고 서비스 인증에서는 타임스탬프와 재전송 캐시 등으로 재사용을 방지한다."
+      }
+    ]
+  },
+  "cef4af6c64:6": {
+    "lessonIds": [
+      "sec-kerberos"
+    ],
+    "prerequisite": "KDC의 인증 서비스와 티켓 발급 서비스는 구분된 역할이다. 서비스 티켓은 대상 서비스가 검증하도록 보호한다.",
+    "trap": "공개키라고 쓰였는지, KDC와 서비스가 공유하는 장기 키라고 쓰였는지 확인한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "공유된 신뢰 기관의 중재로 클라이언트와 서버가 상대를 인증할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "AS와 TGS가 각각 초기 인증과 서비스 티켓 발급을 담당한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "V4 서비스 티켓은 응용 서버의 공개키로 암호화되지 않는다.",
+        "correction": "TGS는 응용 서버와 공유하는 장기 비밀키로 서비스 티켓을 보호한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "클라이언트는 TGT가 유효한 동안 여러 서비스용 티켓을 요청할 수 있다."
+      }
+    ]
+  },
+  "d9aee0bddc:19": {
+    "lessonIds": [
+      "sec-kerberos"
+    ],
+    "prerequisite": "TGT는 TGS에 제시하는 티켓이고 서비스 티켓은 응용 서버에 제시하는 티켓이다.",
+    "trap": "클라이언트가 전달하는 티켓과 클라이언트 자신이 해독할 응답은 보호하는 키가 서로 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "고전적인 Kerberos의 초기 요청은 사용자 비밀번호 평문을 AS에 보내는 과정이 아니다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "AS 응답으로 클라이언트는 TGS와 쓸 세션키와 TGT를 받는다. TGT와 세션키를 전달하는 부분은 서로 다른 키로 보호된다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "유효한 티켓의 재사용은 가능하다. 같은 인증자 메시지를 그대로 재사용하는 것과 구분한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "응용 서버용 티켓을 발급하는 쪽은 TGS다.",
+        "correction": "TGS가 대상 응용 서버와 공유하는 장기 키로 서비스 티켓을 보호한다."
+      }
+    ]
+  },
+  "451d68a259:4": {
+    "lessonIds": [
+      "sec-keys"
+    ],
+    "prerequisite": "교과서식 RSA는 공개 모듈 n과 지수 e에 대해 mᵉ를 n으로 나눈 나머지를 암호문으로 삼는다.",
+    "trap": "거듭제곱한 값과 나머지, 그리고 공개 모듈 자체를 구별한다.",
+    "steps": [
+      "n=17×23=391이다.",
+      "mᵉ=8³=512이다.",
+      "512−391=121이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "법 391에서 512의 나머지가 121이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "512에서 모듈을 한 번 빼면 160이 아니라 121이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "391은 나누는 수다. 나머지는 0부터 390 사이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "512는 모듈러 감소 전 거듭제곱 결과다."
+      }
+    ]
+  },
+  "b3e4e343f8:14": {
+    "lessonIds": [
+      "sec-keys"
+    ],
+    "prerequisite": "패딩 없는 교과서식 RSA에서 (a×b)ᵉ mod n은 aᵉ와 bᵉ의 나머지를 곱해 다시 n으로 나눈 값과 같다.",
+    "trap": "이 곱셈 관계를 OAEP처럼 무작위 인코딩을 포함한 실제 RSA 암호 방식에 그대로 적용하지 않는다.",
+    "steps": [
+      "245=7×35이다.",
+      "두 암호문 11과 42를 곱하면 462이다.",
+      "462−247=215이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "2는 247−245로서 평문과 모듈의 차이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "암호문 곱을 공개 모듈로 나눈 값이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "239는 462를 247로 나눈 나머지가 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "462는 나머지를 취하기 전의 곱이다."
+      }
+    ]
+  },
+  "d9aee0bddc:9": {
+    "lessonIds": [
+      "sec-keys"
+    ],
+    "prerequisite": "기본 DH는 공개 매개변수 p·g와 공개값 gᵃ, gᵇ를 사용하고, 당사자는 개인 지수 a·b와 결과 공유값을 비밀로 한다.",
+    "trap": "법 p와 원시근 g는 모두가 알아도 되지만 최종 공유값은 비밀이어야 한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "개인 지수는 포함했지만 공유값이 빠졌다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "공개 매개변수를 비밀로 분류했고 공유값은 빠졌다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "a, b, gᵃᵇ mod p가 비밀이고 p와 g는 공개된다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "p와 g까지 비밀로 분류한 점이 틀렸다."
+      }
+    ]
+  },
+  "420d6cdf8d:6": {
+    "lessonIds": [
+      "web-session"
+    ],
+    "prerequisite": "서버가 처리하는 상태 변경 요청에는 로그인 정보뿐 아니라 사용자가 의도한 요청인지 확인하는 장치가 필요하다.",
+    "trap": "브라우저에서 스크립트가 실행되는 것과 로그인 상태를 이용하는 요청 위조를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "사용자의 의사와 다른 작업이 서버에 요청된다는 설명은 CSRF에 해당한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "사이트가 기존 브라우저의 인증 상태를 믿고 처리하는 성질이 관련된다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "입력이 브라우저에서 의도하지 않은 스크립트로 실행된다는 설명은 XSS다.",
+        "correction": "CSRF는 인증된 브라우저의 요청을 사이트가 사용자의 의도로 잘못 인정하는 문제다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "예측하기 어렵고 세션에 결합한 토큰을 서버가 검증하면 요청 위조에 대한 방어가 된다."
+      }
+    ]
+  },
+  "5f6f5337e9:14": {
+    "lessonIds": [
+      "ipsec"
+    ],
+    "prerequisite": "보호 모드가 무엇인지와 보호 서비스를 구분한다. 전송 모드는 원래 헤더 뒤의 상위 계층 데이터에, 터널 모드는 내부 IP 패킷 전체에 보안 처리를 적용한다.",
+    "trap": "AH는 헤더에서 변하지 않는 부분 등도 무결성 검사에 넣는다. 이것과 IP 헤더까지 안쪽에 감싸는 터널을 혼동하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "AH는 데이터 발신 인증과 무결성을 제공한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "ESP는 선택한 보안 연관에 따라 암호화로 기밀성을 제공한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "기존 IP 패킷 전체를 새 IP 헤더 안에 넣는 설명은 터널 모드다.",
+        "correction": "전송 모드에서는 기존 IP 헤더를 바깥에 유지하고 내부 전송 데이터에 보호를 적용한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "IKE의 키 합의에는 Diffie–Hellman 계열의 교환이 사용된다."
+      }
+    ]
+  },
+  "03d0931dd1:10": {
+    "lessonIds": [
+      "ipsec"
+    ],
+    "prerequisite": "AH는 인증 헤더, ESP는 캡슐화 보안 페이로드를 뜻한다. 암호화와 인증은 목적이 다른 보안 서비스다.",
+    "trap": "AH로 인증한다는 말은 페이로드를 감춘다는 뜻이 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "AH에는 데이터 내용을 숨기는 암호화 기능이 없다.",
+        "correction": "기밀성이 필요하면 암호화를 선택한 ESP를 사용한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "AH는 무결성·발신 인증과 일련번호 기반의 재전송 방지 지원을 제공한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ESP는 설정한 알고리즘과 보안 연관에 따라 무결성·발신 인증 및 기밀성을 제공할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ESP는 원래 IP 헤더를 유지하는 전송 모드와 내부 IP 패킷을 감싸는 터널 모드를 모두 지원한다."
+      }
+    ]
+  },
+  "eb8e616ff5:1": {
+    "lessonIds": [
+      "net-services"
+    ],
+    "prerequisite": "장치가 어디에 있는지와 관계없이 네트워크를 통해 서버·저장공간·응용 등을 필요한 만큼 쓰는 방식을 생각한다.",
+    "trap": "데이터가 크다는 것과 자원을 서비스로 제공한다는 것은 다른 조건이다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "빅데이터는 양·속도·다양성 등이 큰 데이터와 그 처리 맥락을 가리킨다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "가상현실은 가상 환경에서의 몰입 경험을 제공한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "사물인터넷은 센서 등 물리 사물을 네트워크에 연결한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "클라우드 컴퓨팅은 네트워크를 통해 필요한 컴퓨팅 자원을 유연하게 제공받는 모델이다."
+      }
+    ]
+  },
+  "eb8e616ff5:2": {
+    "lessonIds": [
+      "ds-stack"
+    ],
+    "prerequisite": "스택은 가장 최근 항목부터 꺼내고 큐는 먼저 들어온 항목부터 꺼낸다.",
+    "trap": "묻는 것은 각 문제를 자연스럽게 모델링하는 자료구조다. 여러 스택으로 큐를 구현할 수 있다는 별도 사실과 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "닫는 괄호는 가장 최근의 아직 짝이 없는 여는 괄호와 대응한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "나머지가 생기는 순서와 출력할 순서가 반대여서 스택으로 뒤집을 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "후위식은 피연산자를 스택에 보관하고 연산자를 만나면 꺼내 계산한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "먼저 도착한 고객을 먼저 응대하는 은행 대기열의 직접 모델은 FIFO 큐다."
+      }
+    ]
+  },
+  "eb8e616ff5:3": {
+    "lessonIds": [
+      "sec-hash",
+      "db-acid"
+    ],
+    "prerequisite": "분산 원장은 여러 참여자가 거래를 확인하고 합의한 기록을 유지한다. 공개형과 허가형에서 공개 범위가 다를 수 있다.",
+    "trap": "누가 기록을 검증할 수 있는지와 거래 당사자의 실명 공개 여부는 다른 문제다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "해시 연결로 과거 기록을 바꾸면 이후 검증 결과가 달라져 변조가 드러난다. 합의 등 다른 장치와 함께 보호한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "모든 거래의 열람자가 언제나 당사자뿐이라는 단정은 성립하지 않는다.",
+        "correction": "공개형 블록체인에서는 여러 참여자가 공개 거래 기록을 검증할 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "전형적 공개형 구조에서는 노드들이 중앙 서버 하나를 거치지 않고 P2P 방식으로 정보를 주고받는다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "합의 규칙은 네트워크가 같은 유효한 거래 이력을 선택하도록 해 이중 지불을 방지하는 데 기여한다."
+      }
+    ]
+  },
+  "eb8e616ff5:5": {
+    "lessonIds": [
+      "pl-java",
+      "pl-flow"
+    ],
+    "prerequisite": "언어 처리기는 프로그래밍 언어를 다른 표현으로 바꾸거나 해석해 실행한다.",
+    "trap": "사람이 문서를 편집하는 응용과 프로그램을 번역·실행하는 도구를 나눈다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "어셈블러는 어셈블리 언어를 목적 코드 등으로 변환한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "컴파일러는 소스 언어를 목적 코드나 중간 표현 등으로 번역한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "인터프리터는 프로그램 표현을 해석하면서 실행하는 언어 처리기다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "워드프로세서는 문서 작성·편집용 응용이다."
+      }
+    ]
+  },
+  "eb8e616ff5:6": {
+    "lessonIds": [
+      "db-normal",
+      "db-keys"
+    ],
+    "prerequisite": "슈퍼키는 한 행을 유일하게 식별하는 속성 집합이고 후보키는 그중 불필요한 속성을 뺄 수 없는 최소 슈퍼키다.",
+    "trap": "수록 확정답은 ③이다. 그러나 관계형 이론에서 ‘모든 비자명 함수 종속의 결정자가 슈퍼키’는 실제 BCNF 조건이다. 이 선지를 근거로 슈퍼키라는 용어가 잘못이라고 암기하면 안 된다.",
+    "steps": [
+      "예를 들어 A가 키인 R(A,B,C)에서 AB도 슈퍼키다.",
+      "AB→C 같은 비자명 종속의 좌변이 최소 후보키가 아니라는 것만으로 BCNF 위반은 아니다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "함수 종속은 한 속성 집합의 값이 다른 속성 집합의 값을 결정하는 관계이고 정규화 판단의 기초다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "중복 때문에 생기는 삽입·삭제·갱신 이상을 줄이기 위해 릴레이션을 분해한다는 취지다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "공식 채점은 ③이다. 엄밀한 정의로는 비자명 종속 X→Y마다 X가 슈퍼키이면 BCNF다. 선지와 표준적인 이론 사이의 차이를 분리해서 읽는다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "속성 값이 원자적이라는 것은 1정규형의 전통적 조건이다."
+      }
+    ]
+  },
+  "eb8e616ff5:7": {
+    "lessonIds": [
+      "memory",
+      "pl-scope"
+    ],
+    "prerequisite": "전형적 프로세스 메모리 그림은 코드·정적 저장 데이터·힙·스택을 구분한다.",
+    "trap": "일반적인 교과서 메모리 배치를 묻는다. 실제 호출 규약은 일부 인수나 변수를 레지스터에도 놓을 수 있다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ㄴ은 맞지만 ㄱ은 틀리다. 전역 변수는 통상 정적 저장 영역에 배치된다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "ㄱ과 ㄹ 모두 영역을 잘못 지목했다. 일반적인 호출 프레임은 스택에 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "ㄴ의 텍스트 영역과 ㄷ의 실행 중 동적 할당 영역이 맞다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ㄷ은 맞지만 ㄹ에 나열된 값은 대표적인 스택 프레임의 내용이다."
+      }
+    ]
+  },
+  "eb8e616ff5:8": {
+    "lessonIds": [
+      "net-transport"
+    ],
+    "prerequisite": "TCP와 UDP는 전송 계층에서 포트 번호로 통신 종단의 응용을 구별한다.",
+    "trap": "체크섬 필드의 존재와 반드시 사용하는지 여부를 나눈다. IPv4의 UDP는 체크섬을 생략할 수 있어도 필드는 존재한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ㄴ은 맞지만 UDP는 자체적으로 연결을 수립하지 않으므로 ㄱ이 틀리다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "두 헤더에 모두 출발지·목적지 포트와 체크섬 필드가 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ㄹ은 맞지만 손실 데이터를 다시 보내는 기능은 TCP의 기능이다. UDP 자체에는 없다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ㄹ은 맞지만 UDP 헤더는 8바이트, TCP는 기본 20바이트에 선택 항목을 붙일 수 있다."
+      }
+    ]
+  },
+  "eb8e616ff5:9": {
+    "lessonIds": [
+      "cache"
+    ],
+    "prerequisite": "평균 접근 시간은 적중과 실패의 시간에 각각의 발생 비율을 곱한 합이다.",
+    "trap": "문제에서 검사·적재 시간을 제외하므로 적중 때 1.5ms, 실패 때 11.5ms로 따로 가중한다.",
+    "steps": [
+      "적중률을 h라 하면 2.5=1.5h+11.5(1−h)다.",
+      "정리하면 10h=9이므로 h=0.9다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "h=0.8을 대입하면 3.5ms다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "h=0.85를 대입하면 3.0ms다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "h=0.9일 때 1.35+1.15=2.5ms다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "h=0.95를 대입하면 2.0ms다."
+      }
+    ]
+  },
+  "eb8e616ff5:10": {
+    "lessonIds": [
+      "net-transport"
+    ],
+    "prerequisite": "TCP 서버는 주소에 소켓을 바인딩한 뒤 연결을 기다린다. 클라이언트가 연결을 요청하면 서버는 해당 연결을 위한 소켓을 얻는다.",
+    "trap": "그림의 (가)와 (나)는 둘 다 서버 열에 있고 connect는 클라이언트 열에 이미 적혀 있다.",
+    "steps": [
+      "서버 socket → bind → listen 뒤 클라이언트가 connect한다.",
+      "서버가 accept한 뒤 양쪽 read/write가 데이터를 주고받고 close한다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "request는 그림에서 요구하는 서버의 수신 대기 호출이 아니고 read/write는 연결 종료가 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "connect는 서버의 (나)가 아닌 클라이언트에서 호출한다. 마지막 설명도 틀렸다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "listen, accept, 데이터 송수신이 그림의 세 칸에 들어간다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "데이터 송수신은 맞지만 서버의 두 호출이 틀렸다."
+      }
+    ]
+  },
+  "eb8e616ff5:11": {
+    "lessonIds": [
+      "os-process",
+      "os-synchronization"
+    ],
+    "prerequisite": "IPC는 서로 다른 프로세스가 데이터를 주고받거나 사건을 통지하는 방법이다.",
+    "trap": "부모가 만든 익명 파이프의 파일 디스크립터를 자식이 물려받는 예와, 이름으로 열 수 있는 FIFO를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "파이프는 프로세스 사이에 바이트 흐름을 전달할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "부모·자식 관계가 지명 파이프 사용의 필수조건이라는 설명이 틀렸다.",
+        "correction": "권한이 있는 별개 프로세스도 같은 이름의 FIFO를 열어 통신할 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "시그널은 프로세스에 비동기적으로 사건을 알리는 데 사용할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "공유 데이터를 동시에 갱신할 때는 동기화 등으로 경쟁 상태를 방지해야 한다."
+      }
+    ]
+  },
+  "eb8e616ff5:12": {
+    "lessonIds": [
+      "pipeline"
+    ],
+    "prerequisite": "파이프라인은 여러 명령의 서로 다른 단계를 겹쳐 처리량을 높인다.",
+    "trap": "무엇을 기다리는지 구분한다. 필요한 데이터, 다음 실행 주소, 한 하드웨어 자원은 서로 다른 해저드 원인이다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "앞 명령이 만든 값이 뒤 명령의 입력이라 제때 전달되지 못하면 데이터 해저드가 생긴다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "균등한 단계와 충분한 명령 등 이상 조건에서는 단계 수에 가까운 처리량 향상을 기대할 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "명령을 단계로 나누고 서로 다른 명령의 단계들을 다른 장치에서 겹친다는 취지다. 한 명령의 의존적인 단계를 한꺼번에 끝낸다는 뜻은 아니다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "한 하드웨어 장치를 여러 명령이 동시에 요구하는 현상은 구조적 해저드다.",
+        "correction": "제어 해저드는 분기 등으로 다음 인출 주소가 아직 확정되지 않아 생긴다."
+      }
+    ]
+  },
+  "eb8e616ff5:13": {
+    "lessonIds": [
+      "ds-linked"
+    ],
+    "prerequisite": "원형 연결 리스트의 끝 노드는 첫 노드를 가리켜 닫힌 고리를 이룬다.",
+    "trap": "단순 연결 리스트와 비교할 때 끝 포인터를 유지하는지에 따라 삽입 비용은 달라진다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "정상적인 하나의 고리에서는 어느 노드에서 출발해도 링크를 따라 모든 노드를 방문한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "한 바퀴를 돌면 출발 노드로 돌아온다.",
+        "correction": "같은 고리를 계속 따라가면 다시 출발 노드를 만난다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "끝 노드의 다음 링크는 첫 노드를 가리킨다.",
+        "correction": "마지막 링크를 NULL로 끝내는 것은 전형적인 비원형 리스트다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "원형이라는 사실만으로 끝 삽입이 더 비효율적이지 않다.",
+        "correction": "끝 포인터를 유지하면 원형 단순 연결 리스트에서도 끝 삽입을 상수 시간에 할 수 있다."
+      }
+    ]
+  },
+  "eb8e616ff5:14": {
+    "lessonIds": [
+      "pl-python"
+    ],
+    "prerequisite": "리스트는 같은 값을 여러 번 담고 집합은 같은 원소를 하나만 보관한다. 튜플 c에는 변경 명령이 없다.",
+    "trap": "a.append(3)과 b.add(3)이 길이에 같은 영향을 주는지 살핀다.",
+    "steps": [
+      "처음 길이는 모두 4다.",
+      "리스트 길이만 5가 되고 집합과 튜플은 각각 4다.",
+      "합은 5+4+4=13이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "처음 길이 합 12보다 작아질 삭제 연산이 없다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "리스트에 원소를 하나 추가하므로 12에 머물지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "리스트만 한 칸 늘어 합이 13이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "이미 있는 3을 집합에 다시 더해도 길이는 늘지 않는다."
+      }
+    ]
+  },
+  "eb8e616ff5:15": {
+    "lessonIds": [
+      "io",
+      "binary"
+    ],
+    "prerequisite": "외부 인터럽트는 현재 명령의 계산과 별개의 하드웨어 사건 등으로 전달될 수 있다. 계산에서 일어난 예외는 동기적으로 그 명령에 관련된다.",
+    "trap": "모든 CPU가 산술 오버플로를 반드시 트랩하는 것은 아니다. 이 문항은 교과서의 내부·외부 발생원 분류다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "입출력 장치가 작업 완료 등을 알리는 것은 외부 사건이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "계산 결과가 표현 범위를 넘는 오버플로는 해당 연산과 관련된 내부 조건이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "전원 이상을 알리는 하드웨어 신호는 외부 사건의 예다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "하드웨어의 기계 오작동 등에 대한 통지는 교과서 분류에서 외부 요인이다."
+      }
+    ]
+  },
+  "eb8e616ff5:16": {
+    "lessonIds": [
+      "io",
+      "cpu"
+    ],
+    "prerequisite": "버스는 구성 요소 사이에 주소, 데이터, 제어 신호를 운반한다.",
+    "trap": "메모리 쓰기에서는 CPU가 데이터를 보내고 읽기에서는 메모리가 보낸다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "주소·데이터·제어 버스는 시스템 버스의 기본 기능 구분이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "제어 버스는 읽기·쓰기 같은 제어 신호를 주고받는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "버스 폭은 한 번에 전달 가능한 비트 수와 관계가 있고 다른 조건과 함께 성능에 영향을 준다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "데이터 버스 전체를 항상 단방향이라고 할 수 없다.",
+        "correction": "통상 시스템 데이터 버스는 읽기와 쓰기를 위해 양방향 전달을 지원한다."
+      }
+    ]
+  },
+  "eb8e616ff5:17": {
+    "lessonIds": [
+      "db-definition",
+      "db-acid"
+    ],
+    "prerequisite": "NoSQL은 키·값, 문서, 그래프 등 여러 비관계형 저장 모델을 포괄한다. 시스템마다 일관성·트랜잭션 보장은 다르다.",
+    "trap": "NoSQL이라는 이름만으로 ACID를 전혀 지원하지 않는다고 단정하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "문서마다 일부 필드가 달라지는 등 유연한 스키마를 지원하는 제품이 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "문서·키값 등 여러 방식으로 비정형·반정형 데이터도 다룰 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "확장·분산을 고려한 NoSQL 시스템은 빠르게 증가하는 대용량 데이터를 처리하는 대표적인 선택지다.",
+        "correction": "설계와 업무 조건에 맞는 NoSQL 시스템은 대용량 데이터 처리에 적합할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "일부 분산 시스템은 가용성과 확장성 등을 우선해 일관성 보장을 조절한다는 경향이다. 제품에 따라 ACID 트랜잭션도 제공한다."
+      }
+    ]
+  },
+  "eb8e616ff5:18": {
+    "lessonIds": [
+      "ds-tree",
+      "ds-sort"
+    ],
+    "prerequisite": "이 문항의 힙은 메모리 영역 이름이 아니라 완전 이진 트리에 순서 조건을 둔 이진 힙이다.",
+    "trap": "마지막 배열 칸에 원소를 추가한 다음에도 부모와 비교해 위로 올려야 할 수 있다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "최악에는 새 원소가 트리 높이만큼 올라간다.",
+        "correction": "이진 힙의 삽입은 최악 O(log n), 자리를 바꿀 필요가 없을 때 O(1)이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "힙은 우선순위 큐를 구현하는 대표 자료구조다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "이진 힙의 모양은 마지막 층을 왼쪽부터 채운 완전 이진 트리다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "최대 힙은 부모 키가 자식 키 이상이라는 조건을 만족한다."
+      }
+    ]
+  },
+  "eb8e616ff5:19": {
+    "lessonIds": [
+      "os-process",
+      "io"
+    ],
+    "prerequisite": "커널은 보호된 권한으로 장치·메모리·프로세스 등을 관리한다.",
+    "trap": "시스템 호출은 사용자 프로그램이 커널에 서비스를 요청하는 경계다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "커널은 프로세스·메모리·입출력 관리 등 운영체제 핵심 기능을 담는다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "드라이버는 운영체제가 장치 고유 동작을 제어하도록 연결한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "셸 같은 사용자 인터페이스는 사용자 요청을 받아 시스템 서비스를 사용하고 결과를 보여 줄 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "시스템 호출은 커널을 우회하는 함수 묶음이 아니다.",
+        "correction": "사용자 프로그램이 커널에 보호된 작업을 요청하는 인터페이스다."
+      }
+    ]
+  },
+  "eb8e616ff5:20": {
+    "lessonIds": [
+      "net-services",
+      "net-transport"
+    ],
+    "prerequisite": "응용 프로토콜과 그 아래에서 전달을 맡는 전송 계층 프로토콜은 다른 층이다.",
+    "trap": "메일을 보내는 SMTP와 네트워크 관리용 SNMP의 철자, 원격 터미널과 이름 조회를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "메일 송신 SMTP와 전통적인 원격 터미널 Telnet은 TCP를 쓴다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "SNMP는 네트워크 관리, DNS는 이름 조회다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "SNMP는 메일 전송이 아니고 Telnet의 전송 계층은 TCP다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "SMTP를 UDP와, 원격 접속을 DNS와 연결한 점이 틀렸다."
+      }
+    ]
+  },
   "7e9ba292c3:9": {
     "lessonIds": [
       "sec-policy",
@@ -7316,6 +8648,3779 @@
         "number": 4,
         "matches": false,
         "reason": "객체의 데이터에 작용하는 동작을 메서드로 정의한다."
+      }
+    ]
+  },
+  "d1682b011b:1": {
+    "lessonIds": [
+      "cpu",
+      "io",
+      "pl-flow"
+    ],
+    "prerequisite": "인터럽트 처리와 서브루틴 호출은 현재 실행 지점에서 다른 루틴으로 제어를 옮긴다.",
+    "trap": "외부 인터럽트는 사용자가 실행한 호출 명령 없이도 발생한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ㄱ은 맞으나 외부 인터럽트 처리기를 일반 사용자 프로그램이 선택한다는 ㄴ은 공통 조건이 아니다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "ㄱ의 제어 이전, ㄷ의 복귀를 위한 주소 보존이 공통이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ㄷ은 공통이나 ㄴ은 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ㄴ과 ㄹ 모두 외부 장치 인터럽트에는 일반화할 수 없다."
+      }
+    ]
+  },
+  "d1682b011b:2": {
+    "lessonIds": [
+      "net-transport",
+      "net-layers"
+    ],
+    "prerequisite": "슬라이딩 윈도는 확인받지 않고 보낼 수 있는 범위와 수신할 수 있는 범위를 관리한다.",
+    "trap": "문제의 ‘줄고 늘어남’은 고정 최대 크기 자체와 그중 사용 가능한 여유를 구별해 읽는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "여러 프레임을 연속 전송해 확인 응답을 기다리는 시간을 줄일 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "윈도는 확인되지 않은 전송량을 제한한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "하나씩 보내면 보낼 여유가 줄고 ACK가 누적 데이터를 확인하면 여유를 회복한다는 단순 모형이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "받을 때마다 빈 수신 공간이 저절로 늘지는 않는다.",
+        "correction": "수신하면 버퍼를 사용하고 처리해 비우면 수신 여유가 생긴다."
+      }
+    ]
+  },
+  "d1682b011b:3": {
+    "lessonIds": [
+      "net-layers"
+    ],
+    "prerequisite": "무선 LAN에서는 송신 중 다른 신호와의 충돌을 감지하기 어려워 충돌 회피를 쓴다.",
+    "trap": "CA의 avoidance와 CD의 detection을 혼동하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "CDMA는 코드로 여러 사용자를 구별하는 다중 접속 방식이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "CSMA/CD는 고전적인 공유형 반이중 이더넷에서 충돌을 검출한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "CSMA/CA는 매체를 감지하고 대기·백오프하여 충돌 가능성을 줄인다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ALOHA는 문항의 802.11 매체 접근 방식 명칭이 아니다."
+      }
+    ]
+  },
+  "d1682b011b:4": {
+    "lessonIds": [
+      "net-layers",
+      "net-errors"
+    ],
+    "prerequisite": "해당 시험은 프레임 단위의 전송·오류 제어·흐름 제어를 링크 계층의 대표 기능으로 구분한다.",
+    "trap": "개별 링크 프로토콜에도 접속 관리 절차가 있을 수 있어 ‘연결’이라는 단어만으로 일반화하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "링크 계층은 프레임 단위로 데이터를 묶는다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "링크 프로토콜은 전송 오류 검출 등을 제공할 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "링크 단위 송신량을 조절하는 프로토콜도 있다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "문항의 대표 기능 분류에서 연결 제어가 제외된다.",
+        "correction": "종단 간 연결 설정·관리는 대표적으로 TCP 같은 전송 프로토콜이 제공한다."
+      }
+    ]
+  },
+  "d1682b011b:6": {
+    "lessonIds": [
+      "net-layers"
+    ],
+    "prerequisite": "표준의 대상이 전기적 신호인지 프레임인지 패킷인지 본다.",
+    "trap": "X.25 계열 전체가 아니라 문항의 대표 패킷 계층 기능을 본다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "RS-232C는 직렬 인터페이스의 물리적 신호 등과 관련된다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "HDLC는 프레임 중심의 데이터 링크 프로토콜이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "X.25의 패킷 계층 절차는 네트워크 계층에 해당한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "ISDN은 통합 서비스 디지털 통신망이다.",
+        "correction": "ISDN 자체를 OSI 전송 계층 프로토콜 하나로 분류할 수 없다."
+      }
+    ]
+  },
+  "d1682b011b:7": {
+    "lessonIds": [
+      "pl-flow"
+    ],
+    "prerequisite": "누적 합은 이전 합에 이번 회차의 값을 더한다.",
+    "trap": "I와 1은 다르다. I는 1부터 100까지 바뀐다.",
+    "steps": [
+      "SUM=0부터 시작하고 I를 증가시킨 다음 현재 I를 더한다.",
+      "합은 100×101÷2=5050이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "매번 달라지는 I를 누적한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "SUM을 그대로 넣으면 결과는 0이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "매번 1을 더해 100이 된다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "매번 100을 더해 10000이 된다."
+      }
+    ]
+  },
+  "d1682b011b:8": {
+    "lessonIds": [
+      "pl-pass",
+      "pl-flow"
+    ],
+    "prerequisite": "함수형 매크로는 호출 위치에서 토큰을 치환하고 그 결과를 컴파일한다.",
+    "trap": "컴파일러의 함수 인라인 최적화가 있으므로 실행 성능은 절대 규칙이 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "호출·복귀가 사라질 수 있다는 매크로의 전통적 장점을 설명한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "여러 위치에 본문이 펼쳐져 코드량은 오히려 늘 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "전처리 단계의 매크로 확장은 하드웨어 인터럽트가 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "함수형 매크로는 형식 인자를 사용할 수 있다."
+      }
+    ]
+  },
+  "d1682b011b:9": {
+    "lessonIds": [
+      "binary"
+    ],
+    "prerequisite": "밑이 다른 수는 같은 진법으로 바꿔 비교한다.",
+    "trap": "원문 아래첨자는 순서대로 2, 16, 8, 4다.",
+    "steps": [
+      "2¹⁰=1024, 3×16²+2=770, 2×8³+1=1025, 4⁵−1=1023이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "1024는 1025보다 1 작다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "302₁₆은 770이다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "2001₈은 1025로 가장 크다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "33333₄는 다섯 자리 4진수 최댓값 1023이다."
+      }
+    ]
+  },
+  "d1682b011b:10": {
+    "lessonIds": [
+      "pl-flow"
+    ],
+    "prerequisite": "함수는 홀수를 하나 낮춰 짝수로 만든 뒤 2씩 내려가며 더한다.",
+    "trap": "재귀 호출 횟수와 반환하는 누적 합은 다르다.",
+    "steps": [
+      "19는 18이 되고 18+16+…+2+0이 된다.",
+      "2×(1+…+9)=2×45=90이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "60은 2에서 18까지의 짝수 합이 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "70에는 필요한 항 일부가 빠져 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "80도 재귀가 포함하는 전체 합보다 10 작다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "기저값 0부터 누적한 결과는 90이다."
+      }
+    ]
+  },
+  "d1682b011b:11": {
+    "lessonIds": [
+      "cpu",
+      "cache"
+    ],
+    "prerequisite": "레지스터는 CPU 내부에서 현재 계산에 직접 쓰는 고속 저장소다.",
+    "trap": "주기억장치의 대표 소자인 DRAM과 같은 것으로 단정하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ALU는 산술·논리 연산을 수행한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "레지스터를 일반적인 DRAM 뱅크로 구현한다고 할 수 없다.",
+        "correction": "교과서에서는 플립플롭 등의 고속 저장 회로로 설명한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "MIPS는 초당 백만 명령 수 단위다. 서로 다른 명령 집합의 체감 성능을 그대로 비교하는 값은 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "CPU의 명령 주기는 인출·해독·실행을 포함한다."
+      }
+    ]
+  },
+  "d1682b011b:12": {
+    "lessonIds": [
+      "binary"
+    ],
+    "prerequisite": "4비트 2의 보수의 범위는 −8~7이다.",
+    "trap": "최상위 밖 자리올림과 부호 있는 덧셈의 넘침은 별개다.",
+    "steps": [
+      "각 두 수를 부호 있게 읽은 뒤 수학적인 합이 범위를 벗어나는지 본다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "4+2=6이므로 범위 안이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "−5+7=2로 범위 안이다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "−4+(−6)=−10이므로 범위를 벗어난다. 낮은 네 비트 0110은 +6처럼 보인다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "6+(−7)=−1로 범위 안이다."
+      }
+    ]
+  },
+  "d1682b011b:13": {
+    "lessonIds": [
+      "logic"
+    ],
+    "prerequisite": "카르노맵의 행과 열은 00,01,11,10 순서이며 끝끼리도 인접한다.",
+    "trap": "묶은 칸에서 고정인 변수만 남긴다.",
+    "steps": [
+      "위 두 행 여덟 칸은 A′, B=1·D=1인 네 칸은 BD, 양쪽 끝을 잇는 B=0·D=0 네 칸은 B′D′다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "원식을 A′+BD+B′D′로 복원한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "A를 남기면 A=1인 행의 0까지 포함하게 된다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "AB=10, CD=01에서 D=1이지만 원래 칸은 0이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "AB=11, CD=00에서 D′가 1이지만 원래 칸은 0이다."
+      }
+    ]
+  },
+  "d1682b011b:14": {
+    "lessonIds": [
+      "logic"
+    ],
+    "prerequisite": "그림의 출력에 작은 원이 달린 두 OR 게이트는 NOR이며 서로의 출력을 되먹인다.",
+    "trap": "NOR는 입력 중 하나라도 1이면 출력이 0이다.",
+    "steps": [
+      "위 회로 Q=NOT(A OR Q′), 아래 회로 Q′=NOT(B OR Q)로 읽는다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "B=1에서 Q′가 0, A=0에서 Q가 1이 된다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "A=B=0이면 안정한 이전 상태 Q=0, Q′=1을 유지한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "A=1이면 Q가 반드시 0이 된다.",
+        "correction": "새 상태는 Q=0, Q′=1이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "두 입력이 0이면 이전 상태 Q=1, Q′=0도 유지 가능하다."
+      }
+    ]
+  },
+  "d1682b011b:15": {
+    "lessonIds": [
+      "logic"
+    ],
+    "prerequisite": "JK 입력은 10이면 세트, 01이면 리셋이다.",
+    "trap": "겉에 표시된 부품 이름보다 J·K에 들어가는 신호를 본다.",
+    "steps": [
+      "원문 선에서 J=in, K=NOT(in)이다.",
+      "in=0이면 Q다음=0, in=1이면 Q다음=1이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "T는 입력 1에서 이전 출력을 토글한다. 이 회로는 입력을 복사한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "독립된 S·R 두 입력을 받는 동작이 아니다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "유효 클록에서 Q다음=in이므로 D 플립플롭처럼 동작한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "JK 부품을 썼지만 J·K의 독립적인 네 조합을 모두 사용하지 않는다."
+      }
+    ]
+  },
+  "d1682b011b:16": {
+    "lessonIds": [
+      "cpu",
+      "cache"
+    ],
+    "prerequisite": "프로세서마다 공유 데이터의 캐시 사본을 가질 수 있다.",
+    "trap": "메모리 주소를 공유한다는 사실만으로 캐시 사본이 자동으로 일치하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "하나의 운영체제가 여러 프로세서를 관리할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "밀결합 모형은 공유 메모리로 통신한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "한 프로세서의 쓰기가 다른 캐시의 오래된 사본과 충돌할 수 있다.",
+        "correction": "다중 프로세서에서는 캐시 일관성을 유지하는 방법을 고려한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "데이터 의존성이 없는 부분을 분리하면 병렬 실행 기회가 생긴다."
+      }
+    ]
+  },
+  "d1682b011b:17": {
+    "lessonIds": [
+      "pipeline",
+      "cpu"
+    ],
+    "prerequisite": "파이프라인은 명령 여러 개의 다른 단계를 겹쳐 처리한다.",
+    "trap": "단계 수와 실제 전체 속도 향상 배수는 같다고 보장할 수 없다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ㄱ의 분리된 명령·데이터 메모리는 하버드 구조의 특징이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "ㄴ의 무조건 5배는 채우기·해저드·단계 지연을 무시한 주장이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ㄹ은 맞지만 ㄴ이 틀렸다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "각 단계를 동시에 처리할 하드웨어와 해저드로 인한 지연이라는 ㄷ·ㄹ이 출제 모형에 맞는다."
+      }
+    ]
+  },
+  "d1682b011b:18": {
+    "lessonIds": [
+      "cpu",
+      "io"
+    ],
+    "prerequisite": "임베디드는 제품의 특정 기능 수행을 위해 내장하는 컴퓨터를 가리킨다.",
+    "trap": "특정 용도라고 해서 어떤 하드웨어에도 똑같이 동작하는 것은 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "제품 내부의 전용 목적 제어가 전형적 사례다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "감지나 제어에 시간 제약이 붙는 제품이 많다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "문항의 휴대 정보기기·게임기 등도 제품 기능을 위한 내장 컴퓨터의 사례가 될 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "장치·메모리·전력 같은 하드웨어 조건과 밀접한 경우가 많다.",
+        "correction": "임베디드 소프트웨어 설계는 대상 하드웨어의 제약을 고려한다."
+      }
+    ]
+  },
+  "d1682b011b:19": {
+    "lessonIds": [
+      "pl-java"
+    ],
+    "prerequisite": "객체지향의 대표 특징으로 캡슐화·상속·다형성을 구분한다.",
+    "trap": "여러 언어에서 가능한 제어 기법과 객체지향 고유 설계 원리를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "캡슐화는 상태와 연산을 묶고 접근을 통제한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "함수가 자기 자신을 호출하는 재귀는 절차형 언어에서도 가능하다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "상속은 기존 클래스의 특성을 물려받아 확장하는 방식이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "다형성은 같은 인터페이스 요청이 실제 객체에 따라 다른 동작을 선택하는 성질이다."
+      }
+    ]
+  },
+  "d1682b011b:20": {
+    "lessonIds": [
+      "cpu",
+      "addressing",
+      "pipeline"
+    ],
+    "prerequisite": "전형적인 RISC는 간결한 명령 형식과 비교적 단순한 주소지정 방식을 사용한다.",
+    "trap": "비교표는 전형적인 경향이며 모든 현대 ISA의 절대 조건이 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "단순한 명령 집합을 지향한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "다양하고 복잡한 주소지정 방식은 전형적으로 CISC 쪽 설명이다.",
+        "correction": "RISC는 제한된 단순 주소지정 방식을 이용한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "범용 레지스터를 폭넓게 쓰는 것은 대표적인 특징이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "규칙적인 인출·해독은 파이프라인 구성에 유리하다."
+      }
+    ]
+  },
+  "3de91b61d3:1": {
+    "lessonIds": [
+      "cache"
+    ],
+    "prerequisite": "자주 쓰는 메모리 블록의 복사본을 CPU 가까이 둔다.",
+    "trap": "캐시의 효과는 적중 시 느린 계층을 찾을 필요가 없다는 데 있다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "프로세스 복제 차단은 캐시의 목적이 아니다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "적중한 데이터를 캐시가 내주므로 주기억장치에 가는 횟수를 줄인다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "직접 연결이 불가능해서 설치하는 장치가 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "캐시는 보통 바이트당 제작 비용이 주기억장치보다 높다."
+      }
+    ]
+  },
+  "3de91b61d3:2": {
+    "lessonIds": [
+      "binary"
+    ],
+    "prerequisite": "4비트 2의 보수의 자릿값은 왼쪽부터 −8, 4, 2, 1이다.",
+    "trap": "같은 1000을 부호 있게 해석하는 조건을 지킨다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "1100은 −8+4=−4다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "1000은 −8이고 +8은 범위 밖이다.",
+        "correction": "4비트 부호 없는 정수라면 1000이 8이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "1111은 −8+4+2+1=−1이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "0101은 4+1=5다."
+      }
+    ]
+  },
+  "3de91b61d3:3": {
+    "lessonIds": [
+      "pipeline"
+    ],
+    "prerequisite": "명령 처리량과 명령 한 개의 지연 시간은 다른 양이다.",
+    "trap": "여러 명령이 겹쳐 끝나는 간격이 하나의 작업 시간과 같지는 않다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "이상적이고 충분한 명령 흐름에서 단계 수에 가까운 속도 향상을 목표로 할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "단계 사이 레지스터와 단계 진행 시간이 들어 단일 명령의 지연을 줄이는 것이 주목적은 아니다.",
+        "correction": "여러 명령의 겹침으로 처리량을 높인다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "채워진 파이프라인은 일정 시간에 끝낼 수 있는 명령 수를 늘린다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "동기식 파이프라인의 클록 주기는 가장 느린 단계 등의 지연에 제한된다."
+      }
+    ]
+  },
+  "3de91b61d3:4": {
+    "lessonIds": [
+      "cpu"
+    ],
+    "prerequisite": "인출한 명령을 해독한 뒤 필요한 피연산자를 준비하고 실행한다.",
+    "trap": "결과 저장은 결과를 만든 다음에 온다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "명령 자체를 가져오기 전 해독했다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "ㄷ 인출, ㄱ 해독, ㄴ 피연산자 준비, ㄹ 실행, ㅁ 저장이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "첫 단계 ㄱ과 다음 ㄷ이 뒤바뀌었다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "해독을 실행 뒤에 두어 필요한 연산을 먼저 정할 수 없다."
+      }
+    ]
+  },
+  "3de91b61d3:5": {
+    "lessonIds": [
+      "ds-stack",
+      "ds-linked"
+    ],
+    "prerequisite": "먼저 넣은 항목이 먼저 나가는 규칙이 FIFO다.",
+    "trap": "추상 자료구조의 이용 규칙과 이를 구현하는 방식은 별개다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "큐는 뒤에 넣고 앞에서 뺀다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "스택은 한쪽에서 넣고 빼는 LIFO다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "트리는 부모·자식의 계층 관계를 나타낸다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "연결 리스트로 큐를 구현할 수 있지만 연결 리스트 자체는 FIFO를 요구하지 않는다."
+      }
+    ]
+  },
+  "3de91b61d3:6": {
+    "lessonIds": [
+      "net-switch"
+    ],
+    "prerequisite": "회선은 자원을 예약하고 패킷은 여러 통신이 링크를 공유할 수 있다.",
+    "trap": "회선 설정 후 대기 지연과 설정에 걸리는 시간을 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "데이터그램 패킷 교환은 전용 경로를 미리 예약할 필요가 없다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "간헐적 통신에서는 통계적 공유로 링크를 더욱 효율적으로 쓸 수 있다.",
+        "correction": "패킷 교환의 효율이 일반적으로 낮다고 단정할 수 없다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "예약한 회선은 설정 후 패킷마다 큐에 줄 서는 지연을 줄인다. 항상 모든 조건에서 더 빠르다는 뜻은 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "전통적인 공중 전화망은 회선 교환의 대표 예다."
+      }
+    ]
+  },
+  "3de91b61d3:7": {
+    "lessonIds": [
+      "net-services",
+      "net-transport"
+    ],
+    "prerequisite": "응용 프로토콜의 용도와 하위 전송 보장을 따로 본다.",
+    "trap": "연결하지 않는 전송이 자동으로 신뢰성 있는 전송이 되지는 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "TELNET은 원격 터미널 접속 프로토콜이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "SNMP는 장치 상태 등 망 관리 정보를 교환한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "TELNET·FTP·SMTP는 응용 계층에 속한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "UDP 자체는 손실 복구나 순서 보장을 제공하지 않는다.",
+        "correction": "추가 신뢰성이 필요하면 응용 등에서 별도로 구현한다."
+      }
+    ]
+  },
+  "3de91b61d3:8": {
+    "lessonIds": [
+      "net-errors"
+    ],
+    "prerequisite": "각 묶음의 데이터와 패리티 비트에서 1의 수를 함께 센다.",
+    "trap": "짝수·홀수 규칙이 따로 주어지지 않아도 정상 세 묶음이 따르는 규칙을 찾는다.",
+    "steps": [
+      "총 1의 수는 A=5, B=6, C=4, D=5, E=4다.",
+      "세 개가 정상이라는 조건에서 짝수 패리티이고 홀수인 두 묶음이 오류다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "A와 D만 홀수다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "B와 C는 모두 짝수다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "B와 E는 모두 짝수다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "C와 E는 모두 짝수다."
+      }
+    ]
+  },
+  "3de91b61d3:9": {
+    "lessonIds": [
+      "pl-flow"
+    ],
+    "prerequisite": "어휘 분석은 문자에서 토큰, 구문 분석은 토큰에서 문장 구조를 만든다.",
+    "trap": "타입 등 의미를 검사하기 전에 문장 구조가 먼저 필요하다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "중간 코드 생성이 구문·의미 분석보다 앞선다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "구문 분석 전에 토큰을 준비하는 어휘 분석이 끝에 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "의미 분석을 가장 먼저 할 수 없다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "토큰화, 구문 구조 확인, 의미 확인, 중간 코드 생성 순이다."
+      }
+    ]
+  },
+  "3de91b61d3:10": {
+    "lessonIds": [
+      "pl-flow",
+      "os-process"
+    ],
+    "prerequisite": "전처리·번역·연결·디버깅은 처리 대상이 다르다.",
+    "trap": "전처리 결과는 보통 여전히 소스 형태다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "컴파일러는 소스 코드를 목적 코드 등으로 번역한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "링커는 목적 모듈과 필요한 라이브러리를 결합한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "전처리기의 주된 일은 매크로 치환과 파일 포함이다.",
+        "correction": "기계어 등 목적 코드로 번역하는 일은 컴파일러가 맡는다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "디버거는 실행을 추적하고 상태를 관찰해 오류를 찾는 데 쓰인다."
+      }
+    ]
+  },
+  "3de91b61d3:11": {
+    "lessonIds": [
+      "se-cycle"
+    ],
+    "prerequisite": "폭포수는 요구·설계·구현·시험·유지보수의 전형적 단계 순서로 읽는다.",
+    "trap": "테스트 계획을 미리 세우는 것과 구현 결과를 시험하는 단계를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "제시된 시험 단계가 구현보다 앞선다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "설계를 요구분석 전에 놓았다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "요구·설계와 구현·시험 양쪽이 뒤바뀌었다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "요구에 따라 설계하고 구현 결과를 시험한 뒤 운영·유지보수한다."
+      }
+    ]
+  },
+  "3de91b61d3:12": {
+    "lessonIds": [
+      "os-deadlock"
+    ],
+    "prerequisite": "교착상태의 네 필요조건이 모두 성립할 수 있어야 한다.",
+    "trap": "필요조건 하나가 곧 충분조건인 것이 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "조건 하나를 구조적으로 제거하는 방법은 예방이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "은행원 알고리즘은 안전 상태를 확인해 회피한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "서로 점유한 자원을 기다려 진행하지 못하는 상태를 설명한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "어느 하나로 충분하다는 부분이 틀렸다.",
+        "correction": "네 필요조건이 함께 갖춰져야 교착상태가 가능하다."
+      }
+    ]
+  },
+  "3de91b61d3:13": {
+    "lessonIds": [
+      "cpu",
+      "logic"
+    ],
+    "prerequisite": "문항은 계산에 이용하는 물리적 구현 원리를 구별한다.",
+    "trap": "자주 사용하는 소자와 특정 소자를 쓰지 못한다는 단정은 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "나노 규모의 소자를 이용한다는 설명이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "생체 분자의 특성을 계산에 이용하는 원리를 설명한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "광학·전자 소자를 결합한 구현도 있어 전광집적회로 사용을 배제할 수 없다.",
+        "correction": "광 컴퓨팅은 빛을 이용해 계산이나 신호 처리를 수행한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "큐비트의 중첩 등 양자 역학 원리를 이용한다는 구분에 해당한다."
+      }
+    ]
+  },
+  "3de91b61d3:14": {
+    "lessonIds": [
+      "db-definition",
+      "db-normal"
+    ],
+    "prerequisite": "DBMS는 중복을 통제하고 여러 업무가 일관된 데이터를 쓰게 한다.",
+    "trap": "함수 종속을 분석하는 것과 불필요한 종속성을 장점으로 내세우는 것은 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "중복을 줄이면 갱신 불일치를 줄일 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "권한에 따라 여러 사용자가 자료를 공유할 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "데이터 간 종속성 자체를 유지하는 것을 일반적인 구축 장점으로 보지 않는다.",
+        "correction": "데이터와 응용 간 독립성, 일관성 확보가 대표 목표다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "제약과 거래 관리로 일관성을 유지하는 것은 장점이다."
+      }
+    ]
+  },
+  "3de91b61d3:15": {
+    "lessonIds": [
+      "os-paging",
+      "phishing"
+    ],
+    "prerequisite": "위협 행위의 목적과 정상적인 운영체제 기능을 구분한다.",
+    "trap": "용어의 영어 발음이 비슷해도 담당 영역을 본다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "권한 없는 패킷 관찰은 정보 노출로 이어질 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "신뢰할 대상의 신원·주소 등을 속이는 행위가 정보 탈취에 악용될 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "페이징은 가상 페이지를 물리 프레임에 대응시키는 메모리 관리 기법이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "피싱은 상대를 속여 민감한 정보를 내놓게 하는 사기다."
+      }
+    ]
+  },
+  "3de91b61d3:16": {
+    "lessonIds": [
+      "os-paging",
+      "os-page-replace"
+    ],
+    "prerequisite": "프로그램이 쓰는 가상 주소와 실제 물리 메모리의 위치는 다를 수 있다.",
+    "trap": "주소 공간을 넓히는 효과와 속도 향상을 혼동하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "주소 변환으로 논리 공간과 물리 공간을 분리한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "페이지 부재·디스크 접근으로 오히려 느려질 수 있다.",
+        "correction": "가상 메모리는 개별 실행의 속도 향상을 보장하지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "물리 메모리에 한꺼번에 다 들어가지 않는 프로그램도 실행할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "각 프로그램에서 필요한 일부 페이지만 두면 여러 프로그램을 함께 적재하는 데 도움이 된다."
+      }
+    ]
+  },
+  "3de91b61d3:17": {
+    "lessonIds": [
+      "pl-scope"
+    ],
+    "prerequisite": "같은 이름의 지역변수는 해당 블록에서 바깥 이름을 가린다.",
+    "trap": "f 안에는 지역 b와 c가 있으나 지역 a는 없다.",
+    "steps": [
+      "a=b=c=4에서 전역 a와 지역 b·c가 바뀌어 합 12를 반환한다.",
+      "main에서 전역 a,b,c는 4,2,3이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "반환값 6이 아니라 12이고 a도 바뀐다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "반환값은 12지만 전역 a는 4다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "f의 지역 b·c 변경을 전역 변수에 적용한 보기다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "원문 ④처럼 첫 줄 12, 다음 줄 4 2 3이다."
+      }
+    ]
+  },
+  "3de91b61d3:18": {
+    "lessonIds": [
+      "pl-flow"
+    ],
+    "prerequisite": "특별한 문자열 101 또는 길이 1~2인 이진 묶음 + 010 + 길이 1~2인 이진 묶음을 만든다.",
+    "trap": "전체 길이만 맞는지보다 010의 위치와 양쪽 길이를 확인한다.",
+    "steps": [
+      "조건에 맞는 절단 위치를 찾는다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "01101은 010을 포함하지 않고 독립 대안 101도 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "11·010·00으로 분해된다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "0·010·11로 분해된다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "10·010·11로 분해된다."
+      }
+    ]
+  },
+  "3de91b61d3:19": {
+    "lessonIds": [
+      "cpu",
+      "os-process"
+    ],
+    "prerequisite": "전원 직후의 펌웨어부터 나중에 디스크에서 읽는 부트로더 단계까지 나눠 본다.",
+    "trap": "최초 코드를 모든 후속 부트로더와 동일시하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "초기 부트스트랩은 전원이 들어올 때 바로 실행할 비휘발성 펌웨어에 있다.",
+        "correction": "디스크에는 후속 부트로더나 운영체제가 있을 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "전형적 부팅은 저장장치의 운영체제를 메모리에 올린다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "부팅 중 하드웨어 자체 진단을 수행할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "초기 부트 코드가 커널 진입점에 제어를 넘겨 운영체제가 실행된다."
+      }
+    ]
+  },
+  "3de91b61d3:20": {
+    "lessonIds": [
+      "cpu",
+      "addressing"
+    ],
+    "prerequisite": "다음 인출할 주소를 보관하는 레지스터가 PC다.",
+    "trap": "주소를 잠깐 버스에 내보내는 MAR과 다음 명령 위치를 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "PC는 다음 명령 위치와 PC 상대 주소 계산의 기준을 제공한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "AC는 누산기로 연산 중간값을 담는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "MAR은 이번 메모리 접근 대상 주소를 보관한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "MBR은 메모리에서 읽거나 쓸 내용 데이터를 담는다."
+      }
+    ]
+  },
+  "60b7214405:1": {
+    "lessonIds": [
+      "io"
+    ],
+    "prerequisite": "RFID는 전파로 태그와 판독기 사이 정보를 주고받는다.",
+    "trap": "인식 가능 거리와 물리적인 단자 접촉을 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "무선으로 사물을 식별해 정보를 관리할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "충돌 방지 절차로 여러 태그를 구분해 읽을 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "판독기가 질문하고 태그가 식별 정보 등을 제공한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "RFID는 접촉 단자를 맞대지 않아도 된다.",
+        "correction": "RFID는 비접촉식 식별 기술이다."
+      }
+    ]
+  },
+  "60b7214405:2": {
+    "lessonIds": [
+      "se-modules"
+    ],
+    "prerequisite": "응집도는 한 모듈 안에서 일을 묶은 이유를 나타낸다.",
+    "trap": "통신적(교환적)·순차적·절차적의 기준은 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "앞 요소 출력이 다음 입력인 것은 순차적 응집이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "같은 입력 자료나 출력 데이터를 중심으로 묶는 것이 교환적 응집이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "전통적 분류에서 가장 높은 것은 한 기능에 모인 기능적 응집이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "특정 순서대로 수행한다는 설명만으로는 절차적 응집이다."
+      }
+    ]
+  },
+  "60b7214405:3": {
+    "lessonIds": [
+      "cache"
+    ],
+    "prerequisite": "CPU 가까운 기억 계층은 보통 작고 빠르다.",
+    "trap": "CPU 캐시에 무엇의 사본을 보관하는지 본다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "계층 구조는 장치들의 속도 차이를 완화한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "상위 계층일수록 일반적으로 용량이 작고 접근이 빠르다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "CPU 캐시의 대표 대상은 주기억장치 데이터다.",
+        "correction": "CPU와 주기억장치의 속도 차이를 줄인다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "디스크와 광학 매체는 보조기억장치에 해당한다."
+      }
+    ]
+  },
+  "60b7214405:4": {
+    "lessonIds": [
+      "io"
+    ],
+    "prerequisite": "스트로브는 한 제어선으로 비동기 전송 시점을 알린다.",
+    "trap": "상대가 받았음을 되돌려 알려 주는 별도 신호가 있는지 본다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "송신 측 또는 수신 측 주도 방식이 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "송신 측 주도에서는 유효 데이터가 놓였음을 수신 측에 알린다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "별도 공통 클록 대신 스트로브 제어선을 사용한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "스트로브 하나만으로 상대의 수락을 확인할 수 없다.",
+        "correction": "응답 신호를 추가하는 핸드셰이킹 방식은 수락 여부를 확인할 수 있다."
+      }
+    ]
+  },
+  "60b7214405:5": {
+    "lessonIds": [
+      "io",
+      "cpu"
+    ],
+    "prerequisite": "장치 제어기는 CPU·버스와 개별 주변장치 사이의 속도·형식·제어 차이를 조정한다.",
+    "trap": "종류별 장치 역할과 모든 I/O가 단방향이라는 단정을 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "CPU·장치 사이 교환이 항상 단방향이라는 전제가 틀려 이유가 될 수 없다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "장치마다 다른 제어 절차를 제어기가 중개한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "속도 차이는 버퍼·전송 제어가 필요한 이유다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "자료 폭·형식 차이를 인터페이스가 조정할 수 있다."
+      }
+    ]
+  },
+  "60b7214405:6": {
+    "lessonIds": [
+      "net-services"
+    ],
+    "prerequisite": "XML은 요소와 속성을 가진 구조화된 문서를 표시한다.",
+    "trap": "문서 구조와 화면 표시 스타일을 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "XML 자체는 스타일 정의 표준이 아니다.",
+        "correction": "표현 양식은 CSS나 XSL 계열 도구 등에서 따로 기술할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "출제 당시 XML이 정보 교환과 웹 기술의 기반으로 활용된 사례를 서술했다. 모든 시맨틱 웹 표현이 XML 전용인 것은 아니다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "구조화 문서 교환·출판에 활용할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "요소·속성을 기준으로 문서 내부를 조회할 수 있다."
+      }
+    ]
+  },
+  "60b7214405:7": {
+    "lessonIds": [
+      "cache"
+    ],
+    "prerequisite": "DRAM의 전하는 시간이 지나면 누설되므로 다시 충전한다.",
+    "trap": "휘발성 메모리와 비휘발성 ROM을 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "전형적 DRAM 셀은 축전기의 전하로 비트를 저장한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "주기적 재충전 없이 영구 보관한다는 부분이 틀렸다.",
+        "correction": "DRAM은 전원과 리프레시가 필요하다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "고집적 셀로 비트당 비용을 낮춘다는 전형적 비교다. 실제 소비전력은 동작·구현에 따른다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "디스크보다 빠르고 높은 집적도로 대용량 주기억장치에 적합하다. SRAM보다 빠르다는 뜻은 아니다."
+      }
+    ]
+  },
+  "60b7214405:8": {
+    "lessonIds": [
+      "db-sql",
+      "db-keys"
+    ],
+    "prerequisite": "카디널리티는 결과의 행 개수이며 프로젝션은 중복 투플을 없앤다.",
+    "trap": "부서 수·직원 수·정책 수를 구별한다.",
+    "steps": [
+      "다섯 정책마다 제안자 한 명을 직원 번호로 찾는다. 직원마다 부서 번호에 해당하는 부서 한 개를 찾는다.",
+      "최종 열에 서로 다른 다섯 정책명이 남아 행이 합쳐지지 않는다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "3은 부서 수다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "4는 직원 수다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "다섯 정책 각각이 한 결과 행을 이룬다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "하나의 정책이 여러 부서와 중복 매치되는 자료가 없다."
+      }
+    ]
+  },
+  "60b7214405:9": {
+    "lessonIds": [
+      "net-layers"
+    ],
+    "prerequisite": "리피터는 신호, 브리지는 프레임, 라우터는 IP 패킷을 다룬다.",
+    "trap": "여러 단말을 모으는 허브와 단순 리피터의 기능을 나누어 읽는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "집선·분배 장치는 허브의 대표 설명이다.",
+        "correction": "리피터는 거리가 길어 약해진 신호를 재생해 전달한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "브리지는 링크 계층에서 프레임을 전달·필터링한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "라우터는 네트워크 계층의 경로 정보를 이용해 패킷을 전달한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "게이트웨이는 서로 다른 망·프로토콜 사이의 관문을 뜻할 수 있다."
+      }
+    ]
+  },
+  "60b7214405:10": {
+    "lessonIds": [
+      "cpu",
+      "io"
+    ],
+    "prerequisite": "특정 제품의 기능에 맞게 하드웨어와 소프트웨어를 조합한 것이 임베디드 시스템이다.",
+    "trap": "내장과 외부 의존, 전용 목적과 범용 PC를 뒤섞지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "독립적으로 제어 기능을 수행하는 임베디드 장치도 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "범용 소형 PC만을 뜻하지 않고 하드웨어 제약 때문에 변경이 어려울 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "전용 제어 기능을 수행하면서 사용자 입력과 표시를 지원할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "다양한 제품에 맞는 하나의 고정 솔루션이 있는 것은 아니다."
+      }
+    ]
+  },
+  "60b7214405:11": {
+    "lessonIds": [
+      "pipeline"
+    ],
+    "prerequisite": "여러 명령의 서로 다른 단계를 겹치는 방법이다.",
+    "trap": "한 명령의 지연과 전체 처리율을 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "명령 여러 개가 동시에 서로 다른 단계에 있을 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "겹치기 덕분에 단위 시간의 완료 명령 수가 늘 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "개별 명령은 여러 단계를 모두 지나야 한다.",
+        "correction": "주된 개선 대상은 명령 처리율이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "전형적인 다단계 파이프라인에서 단일 명령은 여러 클록을 거친다."
+      }
+    ]
+  },
+  "60b7214405:12": {
+    "lessonIds": [
+      "os-disk"
+    ],
+    "prerequisite": "C-SCAN은 한 방향으로만 요청을 처리한 뒤 반대쪽 끝으로 돌아온다.",
+    "trap": "헤드가 35에서 47로 왔으므로 증가 방향이다.",
+    "steps": [
+      "47 위쪽 요청을 86,139,158,175 순으로 처리한다.",
+      "끝 199에서 0으로 돌아와 13,22를 증가 순으로 처리한다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "175에서 바로 역방향으로 22·13을 서비스했다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "증가 방향 요청, 끝 199와 0, 다시 13·22가 모두 맞다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "처음부터 감소 방향을 택했다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "199를 지난 뒤 0으로 복귀하지 않고 감소 방향 요청을 처리했다."
+      }
+    ]
+  },
+  "60b7214405:13": {
+    "lessonIds": [
+      "io"
+    ],
+    "prerequisite": "드라이버는 운영체제가 장치를 제어하는 소프트웨어이고 API는 프로그램이 사용하는 기능의 접점이다.",
+    "trap": "멀티미디어 API와 장치별 드라이버는 역할이 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "운영체제와 하드웨어 사이 제어 인터페이스라는 설명이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "DirectX는 멀티미디어 API 모음이다.",
+        "correction": "그래픽·사운드 장치의 드라이버와 협력하지만 그 자체가 장치별 드라이버는 아니다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "전용 드라이버는 제조사 고유 기능·성능 활용에 도움이 된다. 항상 최신이어야만 모든 기능을 쓴다는 절대 법칙은 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "안전 모드는 일부 드라이버 문제의 진단·복구에 활용할 수 있다."
+      }
+    ]
+  },
+  "60b7214405:14": {
+    "lessonIds": [
+      "binary",
+      "logic"
+    ],
+    "prerequisite": "XOR로 선택적으로 비트를 뒤집고 처음 올림 입력에 1을 넣으면 2의 보수 뺄셈이 된다.",
+    "trap": "그림에서 M은 B쪽 XOR와 가장 오른쪽 C₀에 함께 연결된다.",
+    "steps": [
+      "M=1이므로 B 각각이 반전되고 C₀=1이다.",
+      "사다리를 이룬 전가산기들은 A+NOT B+1을 계산한다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "A에 B의 2의 보수를 더해 A−B다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "B가 반전되었으므로 원래 B를 그대로 더하지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "M=0일 때 A+B가 된다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "뒤집은 것은 A가 아니라 B다."
+      }
+    ]
+  },
+  "60b7214405:15": {
+    "lessonIds": [
+      "logic"
+    ],
+    "prerequisite": "E+E′=1, B+B′=1과 분배 법칙을 사용한다.",
+    "trap": "식을 간단히 했을 때 남은 변수가 목표식과 같은지 본다.",
+    "steps": [
+      "④의 첫 항과 마지막 항을 합쳐 A′B(E+E′)=A′B다.",
+      "A′B+A′B′=A′이므로 C′D와 더하면 목표식이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "A=1,B=0,C=1,D=1이면 B′D 때문에 1이나 목표식은 0이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "모든 항이 A′를 포함해 A=1,C=0,D=1일 때 목표의 1을 내지 못한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "(AB)′+B=A′+B′+B=1로 언제나 1이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "상보 항이 합쳐져 정확히 A′+C′D가 남는다."
+      }
+    ]
+  },
+  "60b7214405:16": {
+    "lessonIds": [
+      "sec-keys",
+      "binary"
+    ],
+    "prerequisite": "비대칭 암호는 공개키와 그에 대응하는 개인키 쌍을 사용한다.",
+    "trap": "계산 비용과 키 배포 장점을 바꾸지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "수신자에게 보낼 내용을 공개키로 암호화하고 대응 개인키로 복호화하는 전형적 방식이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "대량 데이터 처리에는 보통 대칭키 암호가 더 효율적이다.",
+        "correction": "공개키 방식은 주로 키 설정 등과 조합해 사용한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "안전한 매개변수와 가정하에서 공개된 정보로 개인키를 구하기 계산상 어려워야 한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "RSA는 공개키 방식의 예다."
+      }
+    ]
+  },
+  "60b7214405:17": {
+    "lessonIds": [
+      "pl-pass",
+      "pl-pointer"
+    ],
+    "prerequisite": "포인터로 전달한 주소의 내용과 값으로 전달한 지역 매개변수는 다르게 변한다.",
+    "trap": "++j는 함수 안에서만 j를 바꾼다.",
+    "steps": [
+      "*i+=5로 원본 x는 15. ++j는 지역 j를 21로 만든다.",
+      "반환은 2×15+21=51, 호출 뒤 y는 20이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "원본 y가 21로 바뀌지 않는다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "원본 x는 주소를 통해 15로 바뀐다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "51,15,20이 두 출력에 차례로 기록된다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "반환은 51이며 y도 그대로 20이다."
+      }
+    ]
+  },
+  "60b7214405:18": {
+    "lessonIds": [
+      "pl-flow",
+      "pl-scope"
+    ],
+    "prerequisite": "후위 증감은 기존 값을 식에 쓰고 변수에는 변경된 값을 남긴다.",
+    "trap": "마지막 거짓인 while 조건에서도 a--를 실행한다.",
+    "steps": [
+      "조건에서 2,1을 비교한 두 회차 본문은 감소한 1,0을 출력한다.",
+      "조건에서 0을 비교해 실패하면서 a는 −1이 된다. 이어 for 두 번에서 −1,0을 출력한다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "원문 ①의 1,0,−1,0과 일치한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "while 탈출 때 일어나는 감소를 생략했다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "첫 while 출력이 2가 아니라 1이고 for 시작은 −1이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "while과 for 양쪽의 초기 출력이 다르다."
+      }
+    ]
+  },
+  "60b7214405:19": {
+    "lessonIds": [
+      "ds-sort",
+      "ds-tree"
+    ],
+    "prerequisite": "힙에서 한 번 원소를 꺼내고 힙을 고치는 시간과 전체 정렬 시간을 구분한다.",
+    "trap": "전체 n개 원소를 반복해서 처리해야 한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "보통의 배열 병합 정렬은 추가 배열이 필요하고 힙 정렬은 제자리 구현이 가능하다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "분할이 한쪽으로 치우치면 퀵 정렬은 O(n²)까지 걸린다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "O(log n)은 힙을 한 번 복원할 때의 비용이다.",
+        "correction": "전체 힙 정렬의 최악 시간은 O(n log n)이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "거의 정렬된 데이터에서는 삽입 시 이동할 원소가 적어 유리하다."
+      }
+    ]
+  },
+  "60b7214405:20": {
+    "lessonIds": [
+      "net-prefix",
+      "net-services"
+    ],
+    "prerequisite": "IP 주소는 인터페이스의 네트워크 위치와 주소 할당 정책에 관련된다.",
+    "trap": "영구적인 장치 고유 번호처럼 이해하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "다른 네트워크로 옮기면 보통 그 망에 맞는 새 주소가 필요하다.",
+        "correction": "항상 이전 IP를 쓰는 것은 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "CIDR 접두사는 8비트 경계 외의 길이도 허용한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "IPv4와 IPv6는 주소 길이와 관용 표기가 다르다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "DHCP는 주소 등 호스트 설정을 자동으로 제공할 수 있다."
+      }
+    ]
+  },
+  "232c80b1b9:16": {
+    "lessonIds": [
+      "sec-kerberos"
+    ],
+    "prerequisite": "KDC의 인증 서비스와 티켓 발급 서비스는 구분된 역할이다. 서비스 티켓은 대상 서비스가 검증하도록 보호한다.",
+    "trap": "공개키라고 쓰였는지, KDC와 서비스가 공유하는 장기 키라고 쓰였는지 확인한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "공유된 신뢰 기관의 중재로 클라이언트와 서버가 상대를 인증할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "AS와 TGS가 각각 초기 인증과 서비스 티켓 발급을 담당한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "V4 서비스 티켓은 응용 서버의 공개키로 암호화되지 않는다.",
+        "correction": "TGS는 응용 서버와 공유하는 장기 비밀키로 서비스 티켓을 보호한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "클라이언트는 TGT가 유효한 동안 여러 서비스용 티켓을 요청할 수 있다."
+      }
+    ]
+  },
+  "9d4b9d463f:1": {
+    "lessonIds": [
+      "addressing"
+    ],
+    "prerequisite": "명령 인출을 제외하고 메모리 피연산자를 읽는 횟수를 센다.",
+    "trap": "레지스터 값을 더하는 계산은 별도 메모리 읽기가 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "직접 주소에서 값을 한 번 읽는다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "메모리에 있는 유효 주소를 먼저 읽고 그 주소의 값을 한 번 더 읽어 두 번이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "지정 값과 인덱스 레지스터로 주소 계산 뒤 값을 한 번 읽는다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "PC 상대 변위로 주소 계산 뒤 값을 한 번 읽는다."
+      }
+    ]
+  },
+  "9d4b9d463f:2": {
+    "lessonIds": [
+      "cache"
+    ],
+    "prerequisite": "여기서 상위 계층은 CPU에 가까운 계층이다.",
+    "trap": "속도·용량·비트당 비용의 증가 방향은 같지 않다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "상위는 통상 접근이 더 빠르다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "상위는 일반적으로 용량이 작다.",
+        "correction": "더 큰 용량은 상대적으로 하위 계층에 배치한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "고속 소자는 비트당 비용이 더 높은 편이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "하위 저장 계층은 디스크·플래시 등 비휘발성 장치를 사용한다."
+      }
+    ]
+  },
+  "9d4b9d463f:3": {
+    "lessonIds": [
+      "net-services",
+      "net-transport"
+    ],
+    "prerequisite": "요청하는 역할이 클라이언트, 서비스를 제공하는 역할이 서버다.",
+    "trap": "역할 분리와 물리 장비 분리는 같지 않다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "같은 컴퓨터에서도 서로 다른 프로세스가 요청·응답할 수 있다.",
+        "correction": "클라이언트와 서버의 물리적 장비가 같아도 된다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "통신 규약을 맞추면 서로 다른 운영체제에서도 통신한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "사용자 인터페이스와 공유 서비스로 나누는 전형적 구조다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "분산 환경에서 자주 이용하는 서비스 구조다."
+      }
+    ]
+  },
+  "9d4b9d463f:4": {
+    "lessonIds": [
+      "db-definition"
+    ],
+    "prerequisite": "외부는 사용자별 보기, 개념은 조직 전체 논리 구조, 내부는 물리 저장을 나타낸다.",
+    "trap": "개념 스키마와 내부 스키마의 대상을 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "데이터 구성과 제약을 명세하는 것이 스키마다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "사용자 관점의 부분 구조를 외부 스키마로 정의한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "외부 관점을 통합한 논리 구조는 개념 스키마다.",
+        "correction": "내부 스키마는 파일 배치·접근 경로 등 물리 저장 구조를 기술한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "전형적인 3단계 구조에서 하나의 개념 스키마가 전체 논리 구조를 나타낸다."
+      }
+    ]
+  },
+  "9d4b9d463f:5": {
+    "lessonIds": [
+      "binary"
+    ],
+    "prerequisite": "양수의 덧셈이며 폭 때문에 잘라낼 비트가 없다고 했다.",
+    "trap": "같은 자릿수라도 8진수의 자릿값은 1,8,64다.",
+    "steps": [
+      "10101110₂=174, 11100011₂=227이어서 합은 401이다.",
+      "401=256+128+16+1=191₁₆=621₈이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "110010001₂는 401이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "421₈은 4×64+2×8+1=273으로 다르다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "401은 계산한 십진수 합이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "191₁₆은 256+144+1=401이다."
+      }
+    ]
+  },
+  "9d4b9d463f:6": {
+    "lessonIds": [
+      "logic"
+    ],
+    "prerequisite": "각 쌍에서 C+C′=1을 적용하고 보수·흡수 법칙으로 줄인다.",
+    "trap": "곱이 아니라 논리합으로 남는 변수를 찾는다.",
+    "steps": [
+      "AB(C+C′)+AB′(C+C′)+A′B′(C+C′)=AB+AB′+A′B′.",
+      "앞 두 항은 A, A+A′B′=A+B′다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "A=0,B=1이면 이 식은 1이나 원식은 0이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "A+B′가 맞다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "A=1,B=1에서 원식 1을 나타내지 못한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "A=1,B=1일 때 AB′는 0이 되어 원식과 다르다."
+      }
+    ]
+  },
+  "9d4b9d463f:7": {
+    "lessonIds": [
+      "ds-tree",
+      "ds-hash"
+    ],
+    "prerequisite": "시간 복잡도는 평균과 최악을 구분한다.",
+    "trap": "해시 충돌과 불균형 트리를 허용한 최악 조건이다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "비정렬 배열은 n개 모두 확인할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "모든 키가 같은 체인에 모이면 O(n)이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "균형 조건이 없으면 한쪽으로 늘어져 O(n)이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "AVL은 높이 균형을 유지해 최악 탐색도 O(log n)이다."
+      }
+    ]
+  },
+  "9d4b9d463f:8": {
+    "lessonIds": [
+      "pl-pointer"
+    ],
+    "prerequisite": "*ptr++는 *(ptr++)로 해석한다.",
+    "trap": "원소를 증가시키는 (*ptr)++와 구분한다.",
+    "steps": [
+      "nums+1은 인덱스 1의 22를 가리킨다.",
+      "이전 포인터의 원소를 읽은 뒤 포인터가 이동하므로 인덱스 1,2,3,4를 읽는다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "11부터가 아니며 원소 값에 1을 더하지 않는다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "인덱스 0의 11을 읽지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "포인터가 이동하므로 22에 1씩 더한 값이 아니다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "22,33,44,55를 차례로 출력한다."
+      }
+    ]
+  },
+  "9d4b9d463f:9": {
+    "lessonIds": [
+      "net-prefix",
+      "net-services"
+    ],
+    "prerequisite": "주소 공간 자체를 늘리거나 기존 주소를 여러 단말·시간에 나눠 쓰는지를 본다.",
+    "trap": "ARP는 주소를 대응시킬 뿐 사용 가능한 주소 수를 늘리지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "NAT는 관련되나 ARP는 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "IPv6와 DHCP는 관련되나 주소 공유에 쓰이는 NAT가 빠졌다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "NAT(특히 포트 변환)는 공인 주소 공유, IPv6는 큰 주소 공간, DHCP 임대는 회수·재사용에 기여한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ARP가 포함되고 NAT가 빠졌다."
+      }
+    ]
+  },
+  "9d4b9d463f:10": {
+    "lessonIds": [
+      "os-schedule"
+    ],
+    "prerequisite": "입출력 없는 문제에서 대기=완료−도착−실행이다.",
+    "trap": "한 번 CPU를 받은 뒤 재대기한 시간도 포함한다.",
+    "steps": [
+      "실행 구간은 P1 0",
+      "10, P2 10",
+      "20, P3 20",
+      "25, P4 25",
+      "35, P5 35",
+      "36, P2 36",
+      "44, P4 44",
+      "46이다.",
+      "대기는 P1부터 0,20,6,19,16초다. 합 61을 5로 나눈다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "10.8이면 대기 합이 54로 실제보다 작다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "61÷5=12.2초다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "13.6이면 합이 68이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "14.4이면 합이 72다."
+      }
+    ]
+  },
+  "9d4b9d463f:11": {
+    "lessonIds": [
+      "cpu",
+      "pipeline"
+    ],
+    "prerequisite": "Flynn은 명령 스트림 수와 데이터 스트림 수를 S(단일), M(다중)으로 표시한다.",
+    "trap": "이미 한 스트림 안에서 처리 단계를 겹치는 파이프라인과 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "SISD는 단일 명령·단일 데이터 스트림이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "SIMD는 하나의 명령 흐름으로 여러 데이터 요소를 처리한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "MISD는 여러 명령 흐름·한 데이터 흐름의 조합이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "단계 중첩은 파이프라인 설명이다.",
+        "correction": "MIMD는 여러 명령 스트림으로 여러 데이터 스트림을 처리한다."
+      }
+    ]
+  },
+  "9d4b9d463f:12": {
+    "lessonIds": [
+      "net-layers",
+      "sec-cia"
+    ],
+    "prerequisite": "발문은 데이터를 관찰해 비밀이 노출되는 현상을 묻는다.",
+    "trap": "기밀성 침해와 가용성 침해를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "서비스 거부는 이용 불가를 유도하는 가용성 문제다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "스머프는 트래픽에 의한 서비스 거부 유형이다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "스니핑은 전송 중인 데이터를 관찰하는 행위로 무단 관찰은 기밀성을 해친다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "트로이 목마는 겉보기 정상 기능 뒤에 악의적 기능을 숨긴 소프트웨어다."
+      }
+    ]
+  },
+  "9d4b9d463f:13": {
+    "lessonIds": [
+      "net-switch"
+    ],
+    "prerequisite": "트리 구조에서 각 노드 사이 경로는 부모·자식 간선을 따라간다.",
+    "trap": "서로 옆에 그려진 형제 노드 사이에 별도 링크가 자동으로 생기지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "분산 자원을 공유하고 작업을 나누면 성능을 높일 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "중앙 집중형 스타는 중앙의 부하나 장애가 전체에 영향을 준다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "순수 트리의 형제 간에는 직접 링크가 없다.",
+        "correction": "공통 부모를 거쳐 통신한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "단말 하나의 단순 고장과 공통 버스 선 자체의 고장은 영향이 다르다."
+      }
+    ]
+  },
+  "9d4b9d463f:14": {
+    "lessonIds": [
+      "se-modules"
+    ],
+    "prerequisite": "모듈 사이의 의존이 결합도, 모듈 안의 관련성이 응집도다.",
+    "trap": "공유 전역 변수와 명시적으로 전달한 자료를 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "결합도는 모듈 간 상호 의존 정도다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "일반적으로 결합도는 낮고 응집도는 높은 설계를 지향한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "공동 자료 영역에 의존하는 것은 공통 결합이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "기능적 응집을 가장 높은 응집도로 제시하는 전통적 분류다."
+      }
+    ]
+  },
+  "9d4b9d463f:15": {
+    "lessonIds": [
+      "ds-stack",
+      "ds-graph"
+    ],
+    "prerequisite": "일반적인 큐는 들어온 순서대로 처리한다.",
+    "trap": "같은 쪽에서 넣고 빼는 구조는 스택이다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "큐의 삽입은 뒤, 삭제는 앞에서 한다.",
+        "correction": "같은 쪽에서 넣고 빼는 것은 LIFO 스택이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "앞서 넣은 자료를 먼저 처리하는 FIFO다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "BFS는 발견 순으로 조사할 정점을 큐에 넣는다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "배열과 연결 리스트 양쪽 모두로 구현할 수 있다."
+      }
+    ]
+  },
+  "9d4b9d463f:16": {
+    "lessonIds": [
+      "os-disk"
+    ],
+    "prerequisite": "FCFS는 도착 순서를 보존하지만 거리까지 최소화하지는 않는다.",
+    "trap": "공평함과 헤드 이동 효율은 다른 지표다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "요청 배열에 따라 헤드가 길게 왕복할 수 있다.",
+        "correction": "FCFS가 모든 경우에 최고 성능인 것은 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "SSTF는 현재 트랙과 거리가 가장 가까운 요청을 우선한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "C-SCAN은 한쪽 방향에서만 요청을 서비스한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "고정 헤드 모형에서는 트랙 탐색보다 회전 위치를 고려하는 큐잉이 가능하다."
+      }
+    ]
+  },
+  "9d4b9d463f:17": {
+    "lessonIds": [
+      "web-session",
+      "net-services"
+    ],
+    "prerequisite": "쿠키는 브라우저가 저장하고 조건에 맞는 후속 요청에 첨부하는 이름·값 데이터다.",
+    "trap": "서버가 쿠키 설정을 지시하는 곳과 실제 저장 위치를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "방문 중에 쿠키가 설정될 수 있다. 구현상 반드시 개별 파일인 것은 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "서버는 세션 식별자·환경 설정 등의 값을 브라우저에 보관하도록 할 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "값은 세션·개인화 등 목적에 따라 달라진다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "쿠키 자체는 보통 브라우저 쪽에 저장한다.",
+        "correction": "별도 서버 세션 데이터는 서버에 저장할 수 있다."
+      }
+    ]
+  },
+  "9d4b9d463f:18": {
+    "lessonIds": [
+      "sec-cia",
+      "net-layers"
+    ],
+    "prerequisite": "인증은 신원 주장, CIA는 기밀성·무결성·가용성을 다룬다.",
+    "trap": "변경 권한을 모두에게 주는 일은 무결성이 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "인증은 주장한 신원을 증거로 확인하는 절차다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "기밀성은 권한 있는 주체로 열람을 제한한다. 단순 로그인만으로 모든 열람 권한을 뜻하지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "무결성은 무단·부적절한 변경으로부터 정확성과 완전성을 지키는 속성이다.",
+        "correction": "아무나 수정하게 한다는 설명은 반대다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "가용성은 권한 있는 사용자가 필요할 때 자원을 이용할 수 있는 성질이다."
+      }
+    ]
+  },
+  "9d4b9d463f:19": {
+    "lessonIds": [
+      "net-services"
+    ],
+    "prerequisite": "발문은 자주 갱신되는 게시물을 구독·배포하는 피드 형식을 묻는다.",
+    "trap": "XML을 사용한다는 공통점만으로 문서 용도를 혼동하지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "XSS는 웹 보안 위협 명칭이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "PICS는 인터넷 콘텐츠 평가·선택 관련 체계다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "RSS는 제목·링크 등 갱신 항목을 구조화해 제공하는 XML 기반 피드 형식이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "XHTML은 HTML을 XML 규칙으로 표현하는 문서 언어다."
+      }
+    ]
+  },
+  "9d4b9d463f:20": {
+    "lessonIds": [
+      "logic",
+      "pl-flow"
+    ],
+    "prerequisite": "C의 논리 참은 연산 결과 정수 1이고 비트 AND는 비트마다 계산한다.",
+    "trap": "&&와 &의 연산 결과는 서로 다른 수일 수 있다.",
+    "steps": [
+      "5 && 5는 1, 0101 & 0101은 0101=5, 5==5는 1, 5−5는 0이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ㄱ의 1과 ㄴ의 5가 다르다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "ㄱ과 ㄷ은 모두 1이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ㄴ은 5이고 ㄷ은 1이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ㄴ은 5이고 ㄹ은 0이다."
+      }
+    ]
+  },
+  "cf0a5fcf52:1": {
+    "lessonIds": [
+      "cpu",
+      "memory"
+    ],
+    "prerequisite": "폰 노이만 모형은 명령도 메모리에 저장해 인출한다.",
+    "trap": "에니악 초기형의 프로그램 설정 방식과 뒤의 개조를 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "초기 ENIAC은 배선·스위치로 프로그램을 구성했다.",
+        "correction": "초기 ENIAC을 최초의 내장 프로그램 컴퓨터로 분류할 수 없다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "내장 프로그램 개념이 해당 구조의 핵심이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "ALU는 제어 신호에 따라 지정된 연산을 수행한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "기계 명령을 부호화해 메모리에 저장하고 읽는다."
+      }
+    ]
+  },
+  "cf0a5fcf52:2": {
+    "lessonIds": [
+      "se-cycle"
+    ],
+    "prerequisite": "각 모형을 구별하는 핵심은 단계와 피드백·위험 평가 방식이다.",
+    "trap": "시제품을 써서 요구를 확인하는 방식과 폭포수의 순차 진행을 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "초기 시제품 피드백은 프로토타이핑의 대표 설명이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "시제품은 완성 전부터 사용자 의견을 받기 위해 만들 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "XP는 1990년대에 발전한 애자일 개발 방법이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "나선형은 반복 주기마다 대안의 위험을 평가하고 완화한다."
+      }
+    ]
+  },
+  "cf0a5fcf52:3": {
+    "lessonIds": [
+      "db-definition"
+    ],
+    "prerequisite": "데이터베이스 기술 관점을 사용자·조직 전체·저장 구현으로 구분한다.",
+    "trap": "조직 전체에서 통합한 논리 모델인지 살핀다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "외부는 특정 사용자·응용이 보는 부분이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "내부는 물리적 저장 구조와 접근 경로에 가깝다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "개념 스키마가 기관 전체의 데이터·관계·제약을 정의한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "물리 스키마는 파일·인덱스 등의 저장 관점이다."
+      }
+    ]
+  },
+  "cf0a5fcf52:4": {
+    "lessonIds": [
+      "logic"
+    ],
+    "prerequisite": "같은 항을 다시 쓰더라도 X+X=X이므로 값은 변하지 않는다.",
+    "trap": "가운데 항 AB′C를 양쪽 묶음에 함께 활용할 수 있다.",
+    "steps": [
+      "ABC+AB′C=AC, AB′C+A′B′C=B′C다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "두 묶음의 합 AC+B′C가 원식과 같다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "A=0,B=0,C=1에서 원식의 1이 빠진다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "A=1,B=1,C=1에서 ABC를 살리지 못한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "A=1,B=0,C=1에서 원식은 1이고 이 식은 0이다."
+      }
+    ]
+  },
+  "cf0a5fcf52:5": {
+    "lessonIds": [
+      "net-layers",
+      "net-services"
+    ],
+    "prerequisite": "전송 계층 TCP·UDP 위에 파일 전송·메일 등 응용이 올라간다.",
+    "trap": "ARP는 IPv4와 링크 주소를 잇는 경계 기능이어서 자료마다 계층 분류가 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "이더넷과 HDLC는 대표적인 링크 계층 기술이다. IEEE 802 계열에는 물리 계층 명세도 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "IP·ICMP·IGMP는 인터넷 계층과 관련되고 ARP는 IP 주소를 링크 주소로 대응시킨다. 이 문항은 함께 분류했다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "FTP와 SMTP는 응용 계층이다.",
+        "correction": "이 보기에서 전송 계층은 TCP와 UDP뿐이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "POP3·DNS·HTTP·TELNET은 응용 계층에서 서비스를 제공한다."
+      }
+    ]
+  },
+  "cf0a5fcf52:6": {
+    "lessonIds": [
+      "net-services"
+    ],
+    "prerequisite": "DHCP는 호스트 주소와 네트워크 설정을 제공한다.",
+    "trap": "주소 배정과 경로 선택은 다른 역할이다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "DHCP는 동적 임대 외에도 관리자 지정 주소를 전달하는 수동 할당 등을 지원한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "이기종 통신규약 변환은 게이트웨이 기능에 해당한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "신호 재생은 리피터 역할이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "IP 패킷의 다음 경로를 정하는 것은 라우터다."
+      }
+    ]
+  },
+  "cf0a5fcf52:7": {
+    "lessonIds": [
+      "net-switch"
+    ],
+    "prerequisite": "다중접속은 이용자를 서로 구분할 기준이 코드·주파수·시간 중 무엇인지로 읽는다.",
+    "trap": "시간 슬롯과 확산 코드를 뒤바꾸지 않는다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "CDMA는 코드로 디지털 사용자 신호를 구별한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "TDMA의 구분 기준은 시간이다.",
+        "correction": "시간 슬롯을 나누어 각 사용자에게 할당한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "FDMA는 주파수 대역을 여러 채널로 분리한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "TDMA는 같은 주파수 자원을 시간별로 번갈아 쓴다."
+      }
+    ]
+  },
+  "cf0a5fcf52:8": {
+    "lessonIds": [
+      "continuity",
+      "se-maintain"
+    ],
+    "prerequisite": "가용성은 운영 시간과 수리 시간을 합한 전체 주기에서 정상 운영한 비율이다.",
+    "trap": "분자는 고장으로 멈춘 시간이 아니라 정상 동작 시간이다.",
+    "steps": [
+      "예로 MTTF=90시간, MTTR=10시간이면 가용성은 90÷100=0.9다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "MTTF/MTTR은 1보다 커질 수 있어 가용 비율이 아니다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "MTTR/MTTF는 수리 대 운영의 상대 비다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "MTTR/(MTTF+MTTR)은 비가용 시간의 비다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "MTTF/(MTTF+MTTR)이 운영 가능 비율이다."
+      }
+    ]
+  },
+  "cf0a5fcf52:9": {
+    "lessonIds": [
+      "cache"
+    ],
+    "prerequisite": "실패 손실은 실패 시 추가 시간이라고 명시했다.",
+    "trap": "추가 100 ns를 전체 시간과 혼동하지 않는다.",
+    "steps": [
+      "실패율은 1−0.9=0.1이다.",
+      "평균은 10+0.1×100=20 ns다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "10은 항상 적중했을 때다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "15는 실패 비용을 반만 반영했다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "적중 90%×10과 실패 10%×110을 더해도 20이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "25라면 실패 추가 비용이 150 ns여야 한다."
+      }
+    ]
+  },
+  "cf0a5fcf52:10": {
+    "lessonIds": [
+      "cpu"
+    ],
+    "prerequisite": "CPU 시간=명령 수×명령당 사이클÷주파수다.",
+    "trap": "GHz와 ms의 10의 거듭제곱을 확인한다.",
+    "steps": [
+      "150000×5=750000클록, 1 GHz는 10⁹클록/초다.",
+      "750000/10⁹초=0.00075초=0.75ms다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "0.75ms가 계산한 시간이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "75ms는 실제의 100배다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "3μs는 3000클록에 해당해 필요한 750000에 못 미친다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "0.3μs는 300클록에 해당한다."
+      }
+    ]
+  },
+  "cf0a5fcf52:11": {
+    "lessonIds": [
+      "pl-java"
+    ],
+    "prerequisite": "객체는 상태와 동작을 가지며 클래스는 인스턴스의 설계도다.",
+    "trap": "여러 개를 묶는 것과 같은 요청에 다른 구현을 적용하는 것을 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "하나의 클래스에서 여러 인스턴스를 만들 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "속성·행동은 객체가 무엇을 알고 무엇을 하는지 나타낸다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "상위 클래스의 일부 멤버와 동작을 상속할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "여러 객체를 묶어 하나처럼 취급하는 설명은 다형성의 정의가 아니다.",
+        "correction": "다형성은 같은 인터페이스 요청에 실제 객체에 맞는 동작을 적용할 수 있는 성질이다."
+      }
+    ]
+  },
+  "cf0a5fcf52:12": {
+    "lessonIds": [
+      "logic",
+      "binary"
+    ],
+    "prerequisite": "NAND는 두 입력을 비트별 AND한 뒤 그 결과의 각 비트를 뒤집는다.",
+    "trap": "OR나 NOR 결과를 고르지 않는다.",
+    "steps": [
+      "10111000 AND 00110011=00110000이다.",
+      "여덟 칸을 반전하면 11001111이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "반전 전 AND 값이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "10111011은 OR 결과다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "AND 뒤의 반전을 올바르게 마쳤다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "01000100은 OR를 반전한 NOR 결과다."
+      }
+    ]
+  },
+  "cf0a5fcf52:13": {
+    "lessonIds": [
+      "io",
+      "os-synchronization"
+    ],
+    "prerequisite": "I/O 상태를 확인하거나 데이터를 옮기는 기법을 찾는다.",
+    "trap": "실제 I/O 코드에서 쓰이는 도구라도 분류의 주목적은 다를 수 있다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "폴링은 장치 준비 상태를 반복 확인한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "인터럽트는 장치가 처리 요청이나 완료를 알리는 데 쓴다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "DMA는 장치와 메모리 간 전송을 지원한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "세마포어의 주목적은 동기화다. I/O 경로에서 사용될 수 있어도 I/O 전송 방식의 이름은 아니다."
+      }
+    ]
+  },
+  "cf0a5fcf52:14": {
+    "lessonIds": [
+      "os-disk"
+    ],
+    "prerequisite": "RAID 0에는 복구용 중복 데이터가 없다.",
+    "trap": "복제나 패리티와 여러 디스크로 나눠 쓰는 일을 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "미러링은 전체 복사본을 만드는 RAID 1의 대표 기법이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "패리티는 RAID 0에서 저장하지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "스트라이핑은 데이터를 여러 디스크에 나눠 병렬 전송할 수 있게 한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "섀도 사본을 두는 것이 RAID 0의 성능 원리는 아니다."
+      }
+    ]
+  },
+  "cf0a5fcf52:15": {
+    "lessonIds": [
+      "malware",
+      "os-files"
+    ],
+    "prerequisite": "바이러스는 숙주에 감염될 수 있고 웜은 독립적으로 전파될 수 있다.",
+    "trap": "상주 여부와 숙주 필요 여부는 다른 특성이다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "파일 감염 바이러스는 실행 파일 등을 감염시키며 상주형 사례가 있다. 상주는 정의상 필수는 아니다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "다른 파일의 일부에 붙어야 하는 종속형이라는 설명은 웜과 맞지 않는다.",
+        "correction": "웜은 독립 실행·전파가 가능하다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "트로이 목마는 유용한 프로그램인 것처럼 속이고 악성 동작을 숨긴다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "매크로 바이러스는 문서 등의 매크로 실행 기능을 이용한다."
+      }
+    ]
+  },
+  "cf0a5fcf52:16": {
+    "lessonIds": [
+      "os-paging",
+      "memory"
+    ],
+    "prerequisite": "가상 주소 폭은 프로세스의 주소 공간, 물리 주소 폭은 실제 메모리를 지정할 수 있는 범위를 정한다.",
+    "trap": "두 폭의 대소관계는 설계 조건이며 보편적인 부등식은 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "가상 주소를 사용해 물리 배치에서 프로그램을 분리한다. 실제 자원 한계가 없어지는 뜻은 아니다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "가상 주소 비트가 반드시 물리 주소 비트 이상일 필요는 없다.",
+        "correction": "두 폭은 아키텍처와 주소 변환 방식에 따라 다를 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "MMU는 가상 주소를 물리 주소로 변환한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "여러 페이지 테이블에서 같은 프레임을 가리키면 공유가 가능하다."
+      }
+    ]
+  },
+  "cf0a5fcf52:17": {
+    "lessonIds": [
+      "pl-flow"
+    ],
+    "prerequisite": "생성 규칙은 맨 처음 letter를 만들고 뒤에 letter 또는 digit을 붙인다.",
+    "trap": "사용 가능한 문자라도 맨 첫 위치에는 숫자를 둘 수 없다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "a는 letter 하나로 생성된다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "a 뒤에 digit 1과 letter b를 붙일 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "a로 시작하고 b,c,3,2,1 모두 허용된 후속 기호다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "첫 글자 3은 letter 규칙으로 생성할 수 없다."
+      }
+    ]
+  },
+  "cf0a5fcf52:18": {
+    "lessonIds": [
+      "pl-scope"
+    ],
+    "prerequisite": "자동 지역 var1은 매번 1로 시작하고 static var2는 지난 호출 값을 유지한다.",
+    "trap": "후위 증가는 식에 증가 전 값을 제공한다.",
+    "steps": [
+      "세 번의 호출에서 var1의 식 값은 1,1,1이고 var2는 1,2,3이다.",
+      "반환값 2,3,4의 합은 9다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "세 호출의 합에서 1이 빠진 값이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "2+3+4=9다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "세 호출 합보다 1 크다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "반환식이 전위 증가를 쓴 것은 아니며 11은 실제 합과 다르다."
+      }
+    ]
+  },
+  "cf0a5fcf52:20": {
+    "lessonIds": [
+      "ds-sort"
+    ],
+    "prerequisite": "문항은 왼쪽부터 이웃을 비교해 큰 값을 오른쪽으로 보내는 패스를 전제한다.",
+    "trap": "한 번의 비교·교환과 배열을 한 바퀴 비교한 패스를 구별한다.",
+    "steps": [
+      "첫 패스 뒤 2,3,5,1,8, 둘째 뒤 2,3,1,5,8, 셋째 뒤 2,1,3,5,8이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "세 번째 패스 상태와 일치한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "네 번째까지 진행한 완성 결과다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "두 번째 패스 결과다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "첫 번째 패스 결과다."
+      }
+    ]
+  },
+  "402f6c06ed:1": {
+    "lessonIds": [
+      "db-acid"
+    ],
+    "prerequisite": "ACID의 네 글자는 원자성·일관성·격리성·지속성을 뜻한다.",
+    "trap": "동시 수행의 가능성과 격리성을 구별한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "원자성은 거래의 전체 반영 또는 전체 취소다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "고립성은 동시에 실행되는 거래의 중간 효과를 격리하는 성질이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "지속성은 확정 결과를 장애 뒤에도 보존하는 성질이다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "병행성은 동시 실행에 관한 말이다.",
+        "correction": "ACID의 C는 병행성이 아니라 일관성이다."
+      }
+    ]
+  },
+  "402f6c06ed:2": {
+    "lessonIds": [
+      "os-process",
+      "os-schedule",
+      "os-paging"
+    ],
+    "prerequisite": "운영체제는 자원을 관리하고 가상 주소 변환을 지원한다.",
+    "trap": "디스크 대기열과 메모리 버퍼, RR과 비선점을 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "ㄱ은 옳지만 ㄴ은 단순 메모리 버퍼링 설명이다. 스풀링은 보통 출력 작업을 디스크 등에 대기시킨다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "ㄱ은 옳으나 RR은 할당량이 소진되면 선점한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "ㄱ의 자원 관리와 ㄹ의 가상 주소 공간 설명이 옳다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "ㄹ은 맞지만 ㄷ은 RR을 비선점형으로 잘못 넣었다."
+      }
+    ]
+  },
+  "402f6c06ed:3": {
+    "lessonIds": [
+      "cache",
+      "os-paging"
+    ],
+    "prerequisite": "L1은 CPU 가까이, L2는 다음 캐시, 이후 RAM과 보조기억장치가 온다.",
+    "trap": "문제의 ‘가상 메모리’는 디스크에서 페이지를 가져올 때의 느린 경로를 뜻한다. 가상 주소 자체를 특정 속도의 소자로 볼 수 없다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "디스크 기반 페이지 적재를 L1보다 빠르게 두었다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "L1, L2, RAM, 디스크 기반 접근 순으로 맞는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "L2·L1 순서를 거꾸로 두고 디스크 접근을 RAM 앞에 놓았다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "RAM을 L1보다 앞에 두고 계층 배열을 충족하지 못한다."
+      }
+    ]
+  },
+  "402f6c06ed:4": {
+    "lessonIds": [
+      "binary"
+    ],
+    "prerequisite": "8진수 한 자리는 세 비트, 16진수 한 자리는 네 비트다.",
+    "trap": "소수부는 소수점에서 오른쪽으로 네 자리씩 모은다.",
+    "steps": [
+      "56.13₈=101110.001011₂다.",
+      "0010 1110 . 0010 1100으로 묶으면 2E.2C₁₆이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "소수부는 .0B가 아니라 .2C다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "정수부와 소수부가 모두 일치한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "정수부 B2는 십진수 178로 56₈=46과 다르다. 소수부도 틀렸다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "소수부는 맞지만 정수부는 2E다."
+      }
+    ]
+  },
+  "402f6c06ed:5": {
+    "lessonIds": [
+      "net-layers",
+      "net-transport"
+    ],
+    "prerequisite": "발문은 인접 링크가 아니라 종단 간의 전달을 묻는다.",
+    "trap": "‘흐름 제어’만 보지 말고 제어 범위를 본다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "전송 계층이 종단 간 연결 관리·신뢰성 등을 제공할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "링크 계층은 인접 장치 간 프레임 전달이 기준이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "네트워크 계층은 패킷 경로·전달을 다룬다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "세션 계층은 응용 사이 대화 설정·관리를 다룬다."
+      }
+    ]
+  },
+  "402f6c06ed:6": {
+    "lessonIds": [
+      "net-errors"
+    ],
+    "prerequisite": "오류 검출 후 다시 보내는 것과 중복 정보로 현장에서 고치는 일을 구분한다.",
+    "trap": "검사용 부호 이름과 재전송 절차는 다른 층위다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "ARQ는 오류·확인 응답을 바탕으로 재전송한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "FEC는 수신 측이 중복 정보로 오류를 정정하는 방식이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "순회 부호는 부호의 종류며 재전송 요구 절차의 이름은 아니다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "해밍 부호는 예를 들어 한 비트 오류의 위치를 찾아 정정하는 데 쓸 수 있다."
+      }
+    ]
+  },
+  "402f6c06ed:7": {
+    "lessonIds": [
+      "os-page-replace"
+    ],
+    "prerequisite": "LFU는 현재 프레임에 있는 페이지의 참조 횟수를 비교해 최솟값을 교체한다.",
+    "trap": "초기에 빈 프레임으로 들어갈 때도 페이지 부재다.",
+    "steps": [
+      "첫 2,3,1이 부재 세 번. 4가 들어올 때 2는 3회, 1은 2회, 3은 1회여서 3을 교체한다.",
+      "다시 3을 요청할 때 4가 가장 적게 쓰여 교체된다. 나머지는 적중이다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "초기 적재 3회와 교체 2회 중 하나를 빼면 4가 된다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "2,3,1,4,다시 3의 다섯 요청에서 부재가 난다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "적중을 하나 더 부재로 세야 6이 된다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "교체 기준을 바꿔 적중 둘을 더 부재로 세면 7이 된다."
+      }
+    ]
+  },
+  "402f6c06ed:8": {
+    "lessonIds": [
+      "db-definition",
+      "db-keys"
+    ],
+    "prerequisite": "CREATE TABLE은 표의 열 구조와 제약을 정의한다.",
+    "trap": "제약 정의는 특정 데이터 조작문과 한 쌍으로만 쓰는 문법이 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "표·열의 이름과 자료형을 선언할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "PRIMARY KEY로 기본키를 지정한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "외래키의 삭제·변경 참조 동작을 설정할 수 있다. 지원 범위는 DBMS마다 다를 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "CHECK는 CREATE TABLE 안에서도 사용한다.",
+        "correction": "CHECK는 입력·갱신될 행의 값이 조건을 만족하도록 선언하는 제약이다."
+      }
+    ]
+  },
+  "402f6c06ed:9": {
+    "lessonIds": [
+      "net-layers",
+      "io"
+    ],
+    "prerequisite": "비동기 직렬 전송에서는 문자 경계를 따로 맞춘다.",
+    "trap": "비동기·동기와 병렬·직렬은 분류 기준이 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "시작·정지 비트로 문자 경계를 알려 주는 전형적인 비동기 전송이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "동기식은 일반적으로 블록·프레임 단위 동기를 쓰며 매 문자 시작·정지 비트가 특징은 아니다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "아날로그는 신호 표현 방식으로 문자 경계의 설명과 다르다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "병렬은 여러 비트를 동시에 전달하는 방식이다."
+      }
+    ]
+  },
+  "402f6c06ed:10": {
+    "lessonIds": [
+      "pl-pass",
+      "pl-pointer",
+      "pl-scope"
+    ],
+    "prerequisite": "값 복사된 b와 원본의 주소를 받은 a,c의 효과를 나눠 추적한다.",
+    "trap": "후위 증가한 x의 증가 전 값이 *a에 들어간다.",
+    "steps": [
+      "*a=x++는 20을 쓰고 x만 21이 된다. 이어 x=b와 b=++x는 지역 변수만 고친다.",
+      "--(*c)는 원본 첫 원소를 19로 만든다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": true,
+        "reason": "원본 a,b,c[0]는 20,20,19다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "호출자의 b는 21로 바뀌지 않는다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "원본 a에는 증가 전 20을 썼다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "a·b·c의 변경을 모두 잘못 추적했다."
+      }
+    ]
+  },
+  "402f6c06ed:11": {
+    "lessonIds": [
+      "ds-sort"
+    ],
+    "prerequisite": "전형적인 비교 정렬의 최악 시간과 자릿수별 분배 정렬을 비교한다.",
+    "trap": "기수 정렬에서는 자료 수뿐 아니라 자릿수와 기수도 비용에 들어간다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "버블 정렬의 일반 최악 시간은 O(n²)이다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "선택 정렬도 전체 후보를 반복 비교해 O(n²)이다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "기수 정렬은 자릿수 d, 기수 k에 대해 전형적으로 O(d(n+k))다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "삽입 정렬은 역순 입력에서 O(n²)이다."
+      }
+    ]
+  },
+  "402f6c06ed:12": {
+    "lessonIds": [
+      "net-errors",
+      "binary"
+    ],
+    "prerequisite": "검사용 중복 정보를 따로 추가하는지 본다.",
+    "trap": "숫자를 표현하는 부호와 오류를 검출하는 검사용 부호를 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "패리티 비트로 홀수 개 비트 반전을 검출할 수 있다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "검사합은 데이터에서 계산한 값과 받은 검사값을 비교한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "CRC는 생성 다항식에 따른 나머지로 오류를 검출한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "BCD는 십진 숫자를 이진 비트로 표현하는 방법이다.",
+        "correction": "일반적 전송 오류 검출을 목적으로 한 방식은 아니다."
+      }
+    ]
+  },
+  "402f6c06ed:13": {
+    "lessonIds": [
+      "ds-stack",
+      "ds-tree"
+    ],
+    "prerequisite": "전위식에서는 연산자 뒤의 완전한 두 하위식이 그 피연산자다.",
+    "trap": "문자들의 위치만 바꾸지 말고 루트 연산자의 두 자식을 찾는다.",
+    "steps": [
+      "맨 앞 +의 왼쪽은 * A B, 오른쪽은 / C D이다.",
+      "괄호를 붙이면 (A×B)+(C÷D)다."
+    ],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "A가 덧셈의 단독 왼쪽 항이 되었다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "A와 B를 곱하는 원식 구조가 없다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "곱과 몫이 각각 덧셈의 왼쪽과 오른쪽이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "D가 덧셈의 단독 오른쪽 항이 되었다."
+      }
+    ]
+  },
+  "402f6c06ed:14": {
+    "lessonIds": [
+      "se-test"
+    ],
+    "prerequisite": "검사 사례를 내부 구조로 고르는지 외부 요구로 고르는지가 기준이다.",
+    "trap": "테스트 수행자가 코드를 알 수 있는지와 실제 설계 근거는 별개다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "화이트박스는 문장·분기 등의 코드 구조를 이용한다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "명세의 입력·출력과 기능만을 기준으로 하는 블랙박스 테스트다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "구조 테스트는 코드 내부 구조를 활용한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "경로 테스트는 제어 흐름의 실행 경로를 살핀다."
+      }
+    ]
+  },
+  "402f6c06ed:15": {
+    "lessonIds": [
+      "pl-java"
+    ],
+    "prerequisite": "상위 클래스의 인스턴스 메서드와 같은 시그니처로 하위 구현을 다시 제공하는 상황이다.",
+    "trap": "매개변수 목록으로 여러 호출 형태를 추가하는 오버로딩과 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "추상 클래스는 인스턴스화 등에서 제약이 있는 클래스 종류다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "인터페이스는 구현할 동작의 계약을 표현한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "오버로딩은 같은 이름에 다른 매개변수 목록을 제공한다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "부모 메서드의 하위 구현을 다시 정의하는 오버라이딩이다."
+      }
+    ]
+  },
+  "402f6c06ed:16": {
+    "lessonIds": [
+      "net-services",
+      "web-session"
+    ],
+    "prerequisite": "캐시는 응답 자원을 재사용하고 쿠키는 브라우저의 상태 값을 요청에 실어 보낸다.",
+    "trap": "둘 다 저장소를 쓸 수 있지만 무엇을 재사용하는지가 다르다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "POP3·IMAP은 메일 수신·열람, SMTP는 메일 전송에 쓰인다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "RSS는 XML 기반 피드로 갱신 항목을 제공한다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "CGI는 웹 서버와 외부 프로그램 사이 요청·응답 인터페이스다."
+      },
+      {
+        "number": 4,
+        "matches": true,
+        "reason": "사용자 식별용 상태 값의 설명은 쿠키다.",
+        "correction": "웹 캐시는 응답 사본을 재사용해 전송량과 지연을 줄인다."
+      }
+    ]
+  },
+  "402f6c06ed:17": {
+    "lessonIds": [
+      "os-disk"
+    ],
+    "prerequisite": "머리를 실제 끝 트랙까지 이동하는지, 서비스를 어느 방향에서 하는지 나눠 읽는다.",
+    "trap": "LOOK과 SCAN의 끝점 차이를 확인한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "현재 가장 가까운 요청 선택은 SSTF다. FCFS는 도착 순서다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "N-step-SCAN은 요청을 일정 수씩 묶어 SCAN 처리하는 방식이다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "C-LOOK은 진행 방향 끝 요청에서 물리적 끝을 생략하고 반대편 남은 요청으로 순환한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "SSTF는 가까운 요청이 계속 들어오면 먼 요청의 대기가 늘어 공평성을 보장하지 않는다."
+      }
+    ]
+  },
+  "402f6c06ed:18": {
+    "lessonIds": [
+      "memory",
+      "net-services"
+    ],
+    "prerequisite": "압축 뒤 원본을 정확히 되살릴 수 있으면 무손실이다.",
+    "trap": "같은 값이 길게 반복될 때 유리하다는 조건은 RLE가 손실이라는 뜻이 아니다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "음성·영상·문자 등 여러 매체를 통합 처리하는 멀티미디어의 설명이다."
+      },
+      {
+        "number": 2,
+        "matches": true,
+        "reason": "RLE는 값과 반복 횟수를 저장해 정확히 복원한다.",
+        "correction": "기본 RLE는 무손실 압축이다."
+      },
+      {
+        "number": 3,
+        "matches": false,
+        "reason": "RTP는 실시간 미디어 운반에 쓰이며 흔히 UDP 위에서 사용한다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "JPEG은 색상 사진 압축에 널리 쓰인다."
+      }
+    ]
+  },
+  "402f6c06ed:19": {
+    "lessonIds": [
+      "pl-java"
+    ],
+    "prerequisite": "abstract 클래스는 참조 변수의 타입이 될 수 있지만 직접 new로 만들 수 없다.",
+    "trap": "왼쪽 변수 타입과 오른쪽 실제 생성 타입을 구분한다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "new A()는 추상 클래스 직접 생성이라 실패한다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "new B()도 추상 클래스 직접 생성이라 실패한다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "구체 클래스 C가 disp를 구현했고 C 인스턴스는 상위 A 타입으로 참조할 수 있다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "왼쪽이 B여도 new B()는 허용되지 않는다."
+      }
+    ]
+  },
+  "402f6c06ed:20": {
+    "lessonIds": [
+      "io",
+      "net-services"
+    ],
+    "prerequisite": "착용·태그 인식·차량 정보 통신·현실 화면에 정보 덧씌우기는 별개 기술이다.",
+    "trap": "영어 용어마다 어떤 현상의 이름인지 대응시킨다.",
+    "steps": [],
+    "options": [
+      {
+        "number": 1,
+        "matches": false,
+        "reason": "태그와 판독기·안테나는 RFID 인식 시스템의 구성 요소다."
+      },
+      {
+        "number": 2,
+        "matches": false,
+        "reason": "IC 칩 기반 스마트 카드는 프로세서와 메모리·보안 기능을 가질 수 있다."
+      },
+      {
+        "number": 3,
+        "matches": true,
+        "reason": "실세계 위에 가상 정보를 겹치는 것은 증강현실이다.",
+        "correction": "텔레매틱스는 통신·정보 처리를 결합해 차량 위치·교통 등 서비스를 제공하는 기술이다."
+      },
+      {
+        "number": 4,
+        "matches": false,
+        "reason": "입거나 착용하면서 쓰는 컴퓨터는 웨어러블 컴퓨팅이다."
       }
     ]
   }
