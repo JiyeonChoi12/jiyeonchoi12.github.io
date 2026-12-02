@@ -363,6 +363,34 @@ function renderTermIndex(query) {
       escapeHtml(lesson.title)+' 절 보기 →</button></dd></div>').join('') || '<p>다른 단어나 약자로 찾아보세요.</p>';
 }
 
+function conceptBlock(block) {
+  const e=escapeHtml;
+  if (typeof block==='string') return '<p>'+e(block)+'</p>';
+  if (block.type==='compare') return '<dl class="concept-compare">'+block.rows.map(([term,meaning])=>
+    '<div><dt>'+e(term)+'</dt><dd>'+e(meaning)+'</dd></div>').join('')+'</dl>';
+  if (block.type==='steps') return '<ol class="concept-steps">'+block.items.map(item=>'<li>'+e(item)+'</li>').join('')+'</ol>';
+  return '<div class="concept-callout concept-'+e(block.type)+'"><strong>'+e(block.label)+'</strong><p>'+e(block.text)+'</p></div>';
+}
+
+function conceptPages(lesson) {
+  const e=escapeHtml;
+  return lesson.formal.map(([title,blocks],i)=>{
+    const priority=/^(기출|필수|심화|참고) · /.exec(title);
+    const relatedFigures=lesson.diagrams.filter(d=>d.concept===title);
+    const headings=new Set([title,...relatedFigures.map(d=>d.title)]);
+    const questions=(questionsByLesson.get(lesson.id)||[]).filter(q=>
+      choiceEvidence[q.paper.id+':'+q.number]?.some(([id,h])=>id===lesson.id && headings.has(h)));
+    const practice=questions.map(q=>'<button class="concept-practice" data-book-question="'+e(q.id)+'">'+
+      e(paperLabel(q.paper))+' '+q.number+'번</button>').join('');
+    const heading='<header class="concept-heading"><span class="concept-number">'+String(i+1).padStart(2,'0')+'</span>'+
+      '<h5 data-original-title="'+e(title)+'">'+e(priority?title.slice(priority[0].length):title)+'</h5>'+
+      (priority?'<span class="concept-priority">'+e(priority[1])+'</span>':'')+'</header>';
+    return '<div class="exam-concept">'+heading+'<div class="concept-body">'+
+      blocks.map(conceptBlock).join('')+relatedFigures.map(diagramTable).join('')+
+      (practice?'<div class="concept-references"><b>기출 적용</b>'+practice+'</div>':'')+'</div></div>';
+  }).join('');
+}
+
 function renderBook() {
   if (bookQuestion) {
     renderQuestions('#book-question', [bookQuestion], '');
@@ -387,8 +415,8 @@ function renderBook() {
     '<button data-book-index="'+index+'" '+(index===bookIndex?'aria-current="step"':'')+'><span>'+number(i)+'</span> '+e(section.title)+'</button>').join('');
   $('#book-select').innerHTML = partLessons.map(({section,index},i)=>
     '<option value="'+index+'" '+(index===bookIndex?'selected':'')+'>'+number(i)+' · '+e(section.title)+'</option>').join('');
-  const formal = lesson.formal.map(([title,paragraphs])=>'<div class="exam-concept"><h5>'+e(title)+'</h5>'+
-    paragraphs.map(body=>'<p>'+e(body)+'</p>').join('')+'</div>').join('');
+  const formal = conceptPages(lesson);
+  const overviewFigures=lesson.diagrams.filter(d=>!d.concept);
   const terms = lesson.terms.map(([term,meaning])=>'<dt>'+e(term)+'</dt><dd>'+e(meaning)+'</dd>').join('');
   const targets = lesson.targets.map(({goal,questions})=>{
     const examples = questions.map(([paperId,num,caption])=>({
@@ -418,7 +446,7 @@ function renderBook() {
   const sections={
     read:['원리와 그림',termIndex+'<div class="book-easy"><h4>'+e(lesson.lead)+'</h4><p>'+e(lesson.story)+'</p></div>'+
     (prerequisites.length?'<div>먼저 읽으면 좋은 절 '+prerequisites.map(lessonButton).join('')+'</div>':'')+walkthrough(lesson.walkthrough)+sequenceDiagram(lesson.sequence)+
-    '<details class="book-extend"'+(local.readerPass==='read'?' open':'')+'><summary>'+e(lesson.expand)+'</summary>'+lesson.diagrams.map(diagramTable).join('')+'</details>'+
+    (overviewFigures.length?'<details class="book-extend"'+(local.readerPass==='read'?' open':'')+'><summary>'+e(lesson.expand)+'</summary>'+overviewFigures.map(diagramTable).join('')+'</details>':'')+
     readerLab(lesson.id)],
     organize:['개념 정리',formal+(lesson.advanced?.length?'<details><summary>심화 · 변형 문제 대비</summary>'+lesson.advanced.map(s=>'<p>'+e(s)+'</p>').join('')+'</details>':'')],
     practice:['기출 · 출제 근거',practice+additional+(practice||additional?'<p class="frequency-rule">빈출 표시는 이 과목 국가직·지방직 9급에서 연결을 확인한 연도가 세 해 이상일 때 붙습니다.</p>':'<p>이 절에 직접 연결한 기출은 아직 없습니다.</p>')],
@@ -477,7 +505,7 @@ function attachBookEvents() {
     if(dialog.open){dialog.close();bookQuestion=null;}
     selectBookLesson(index);
     if(button.dataset.passage){
-      const heading=$$('#book-lesson h5,#book-lesson figcaption').find(el=>el.textContent===button.dataset.passage);
+      const heading=$$('#book-lesson h5,#book-lesson figcaption').find(el=>(el.dataset.originalTitle||el.textContent)===button.dataset.passage);
       if(heading){
         const details=heading.closest('details');if(details)details.open=true;
         heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'center'});
@@ -646,9 +674,10 @@ async function main(){
       englishBook.readRoute(location.hash.slice(1));
       navigate('english');return;
     }
-    const match = /^#textbook(?:\/([^/]+))?$/.exec(location.hash);
+    const match = /^#textbook(?:\/([^/]+)(?:\/(organize))?)?$/.exec(location.hash);
     if (match) bookIndex = Math.max(0,concepts.findIndex(lesson=>lesson.id===match[1]));
     navigate(match?'textbook':'bank');
+    if(match?.[2]) $('#reader-organize')?.scrollIntoView({block:'start'});
   }
   try {
     const [coreWords,patterns,everyday,grammar,reading,index,stories,sentences,frames,foundation,occurrences] = await Promise.all(

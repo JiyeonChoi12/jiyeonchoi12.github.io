@@ -84,6 +84,7 @@
 .book-diagram th, .book-diagram td { padding: 6px 4px; }
 .book-diagram tbody td { background: white; border: 1px solid #b6caca; border-radius: 4px; }
 .memory-diagram table { min-width: 290px; }
+.memory-diagram thead th {overflow-wrap:normal;word-break:keep-all;}
 .memory-diagram tbody td { font-family: ui-monospace,Consolas,monospace; color: #164c51; font-size: 1.12rem; font-weight: 700; }
 .book-diagram p { font-size: .9rem; margin-top: 10px; color: #395454; }
 .memory-diagram td.changed-cell { background: #d1eae3; border: 2px solid #286d62; }
@@ -140,9 +141,45 @@
 .book-mobile-contents { display: none; }
 .book-lesson { font-size: clamp(1rem,1.3vw,1.1rem); line-height: 1.8; }
 .book-easy { border: 0; padding: 0; margin: 18px 0 22px; }
-.book-easy p, .exam-concept p, .book-glossary dd { max-width: 60ch; }
-.book-lesson .exam-concept + .exam-concept { margin-top: 22px; }
-.exam-concept p + p { margin-top: .5em; }
+.book-easy p, .book-glossary dd { max-width: 60ch; }
+#reader-organize { border-top:2px solid #294b50; }
+#reader-organize > h4 { font-size:1.55rem; letter-spacing:-.045em; margin:0 0 1.4rem; }
+.exam-concept { max-width:48rem; color:#24343a; }
+.book-lesson .exam-concept + .exam-concept { margin-top:2.1rem; border-top:1px solid #dce5e3; padding-top:1.4rem; }
+.concept-heading { display:flex; align-items:baseline; gap:.65rem; margin-bottom:.7rem; }
+.concept-number { font:700 .95rem/1.4 ui-monospace,monospace; color:#326e65; border-bottom:2px solid #8bb7ac; }
+.book-lesson .concept-heading h5 {font-size:clamp(1.1rem,2vw,1.32rem);color:#142c32;line-height:1.45;letter-spacing:-.04em;margin:0;}
+.concept-priority {flex:none;align-self:center;font-size:.78rem;font-weight:700;color:#3d655e;border:1px solid #b7cec7;padding:0 .35rem;border-radius:3px;}
+.concept-body {font-size:1rem;line-height:1.8;}
+.concept-body > p,.concept-body li,.concept-body dd {max-inline-size:40rem;}
+.concept-body > p + p {margin-top:.65rem;}
+.book-lesson .concept-compare {margin:.8rem 0; border-top:2px solid #496761;}
+.concept-compare > div {display:grid;grid-template-columns:minmax(6rem,25%) 1fr;border-bottom:1px solid #d4dfdd;}
+.book-lesson .concept-compare :is(dt,dd) {margin:0;padding:.54rem .8rem;line-height:1.65;}
+.concept-compare dt {background:#edf4f1;color:#214841;font-weight:700;}
+.concept-callout {margin:.9rem 0;padding:.65rem 1rem;border-left:3px solid #5d8079;background:#f2f6f4;}
+.concept-callout strong {font-size:.82rem;color:#315950;}
+.concept-formula p {font-size:1.09rem;font-weight:700;font-variant-numeric:tabular-nums;}
+.concept-example {background:transparent;border-left:2px solid #adc5c0;}
+.concept-references {display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .7rem;margin-top:.75rem;font-size:.86rem;}
+.concept-references b {color:#355f55;}
+.concept-practice {padding:.15rem 0;border:0;background:transparent;color:#29576a;text-decoration:underline;text-underline-offset:3px;}
+.concept-note {background:#fcf6e9;border-color:#ac8138;}
+.concept-note strong {color:#795a26;}
+.concept-steps {padding-inline-start:1.8rem;}
+.concept-steps li {padding-inline-start:.3rem;margin:.32rem 0;}
+.concept-steps li::marker {font-weight:700;color:#326e65;}
+.concept-body .book-diagram {margin:1.1rem 0 .35rem;border-radius:5px;}
+@media (max-width:520px) {
+  .concept-heading {gap:.45rem;flex-wrap:wrap;}
+  .concept-heading h5 {max-width:calc(100% - 2em);}
+  .book-lesson .concept-compare :is(dt,dd) {padding:.45rem;}
+}
+@media print {
+  .concept-heading {break-after:avoid;}
+  .exam-concept {max-width:none;}
+  .concept-compare > div,.concept-callout {break-inside:avoid;}
+}
 .book-walk { margin: 16px 0; background: #faf7ed; border: 1px solid #ded9c9; border-radius: 14px; padding: clamp(14px,2.5vw,26px); }
 .book-walk figcaption { color: #695c38; font-size: .9rem; font-weight: 650; }
 .walk-panel { margin: 14px 0 12px; }
