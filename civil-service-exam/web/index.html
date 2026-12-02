@@ -13,7 +13,8 @@
 </head>
 <body>
 <div id="app" class="shell">
-  <aside class="sidebar">
+  <aside class="sidebar" id="site-menu">
+    <button class="menu-control" id="hide-menu" aria-controls="site-menu" aria-expanded="true">메뉴 접기</button>
     <div class="brand"><div class="brand-icon">공</div><div><strong>전산직 학습실</strong><small>2028 · 개인용</small></div></div>
     <div class="sidebar-label">학습 공간</div>
     <nav aria-label="학습 메뉴">
@@ -31,6 +32,7 @@
   </aside>
 
   <main class="main">
+    <button class="menu-control" id="show-menu" aria-controls="site-menu" aria-expanded="false">메뉴 펼치기</button>
     <header class="topbar"><div><h1 id="page-title">기출 문제은행</h1></div><div class="top-actions"><button id="export-backup" class="btn secondary">학습 기록 백업</button><label class="btn secondary file-btn">기록 복원<input type="file" id="import-backup" accept="application/json,.json" hidden></label></div></header>
     <div class="notice" role="alert" hidden></div>
 
@@ -65,19 +67,20 @@
     </section>
 
     <section data-view="textbook" class="view">
+      <div class="reader-toolbar"><button id="book-focus" class="btn secondary" aria-pressed="false">집중 학습</button><label>회독 <select id="book-pass"><option value="read">1회독 · 원리 이해</option><option value="organize">2회독 · 개념 정리</option><option value="practice">3회독 · 기출 풀이</option><option value="recall">시험 직전 · 핵심 회상</option></select></label></div>
       <div class="book-picker"><label>과목 <select id="book-subject"></select></label><label>단원 <select id="book-part"></select></label></div>
       <header class="book-cover"><div><p id="book-part-label">컴퓨터일반 · PART 01</p><h2 id="book-part-title">전자계산기구조론</h2></div><button id="print-textbook" class="btn secondary small">이 절 인쇄 · PDF</button></header>
       <div class="book-layout">
-        <nav class="book-contents" aria-label="선택한 단원의 목차"><h3>이 단원의 목차</h3><div id="book-sections"></div></nav>
+        <nav class="book-contents" aria-label="선택한 단원의 목차"><button class="menu-control" id="hide-contents" aria-expanded="true" aria-controls="book-sections">목차 접기</button><h3>이 단원의 목차</h3><div id="book-sections"></div></nav>
         <label class="book-mobile-contents">절 선택 <select id="book-select"></select></label>
-        <article id="book-lesson" class="book-lesson"></article>
+        <div class="reader-column"><button class="menu-control" id="show-contents" aria-expanded="false" aria-controls="book-sections">목차 펼치기</button><article id="book-lesson" class="book-lesson"></article></div>
       </div>
 
     </section>
 
     <section data-view="english" class="view" aria-label="영어 교재"><div id="english-book"></div></section>
     <section data-view="reference" class="view"><div class="section-heading"><div><h2>자료집 · 영어 단어장</h2><small>핵심 공식, 비교표, 암기자료, 검수된 어휘</small></div></div><p><button class="btn secondary" data-open-english>영어 단어·숙어장 열기</button></p><div id="reference-list" class="resource-list"></div></section>
-    <section data-view="bookmarks" class="view"><div class="section-heading"><h2>북마크 문제</h2><small>저장한 문제만 다시 학습</small></div><div id="bookmark-list" class="question-list"></div></section>
+    <section data-view="bookmarks" class="view"><div class="section-heading"><h2>북마크한 기본서</h2></div><div id="saved-lessons"></div><div class="section-heading"><h2>북마크 문제</h2></div><div id="bookmark-list" class="question-list"></div></section>
     <section data-view="wrong" class="view"><div class="section-heading"><h2>오답노트</h2><small>최근 틀린 문제와 반복 실수 관리</small></div><div id="wrong-list" class="question-list"></div></section>
     <section data-view="verification" class="view"><div class="section-heading"><h2>출처 · 검수 현황</h2><small>검증 전 문제는 정식 학습 콘텐츠로 취급하지 않음</small></div><div id="verification-list"></div></section>
       <dialog id="book-dialog" aria-label="기본서 연계 기출"><form method="dialog"><button class="btn secondary" autofocus>본문으로 돌아가기</button></form><div id="book-question"></div></dialog>

@@ -1,6 +1,45 @@
 .book-cover, .book-layout { --book-accent: #235e65; --book-line: #d9e2e3; }
+.main { min-width:0; }
+.reading-book .main {max-width:none;align-self:flex-start;margin-block:0;}
+.reader-column {min-width:0;}
+.menu-control { display:none; background:white; border:1px solid #b7c6ce; color:#30495a; border-radius:6px; padding:7px 12px; }
+.reader-toolbar,.reader-actions,.section-jumps,.lab-controls {display:flex; align-items:center; flex-wrap:wrap; gap:8px 12px; margin:12px 0;}
+.reader-toolbar {justify-content:space-between;}
+.reader-toolbar label,.lab-controls label {display:flex; align-items:center; gap:8px;}
+.reader-toolbar select,.lab-controls select,.lab-controls input {font:inherit; border-radius:6px; border:1px solid #a9bdb9; padding:6px; background:white; color:#204347;}
+.reader-actions [aria-pressed="true"],#book-focus[aria-pressed="true"] {background:#dceee8;color:#214f48;border-color:#649689;}
+.section-jumps button,.lesson-link {font:inherit; color:#205b60; background:white;border:1px solid #b6ccca;border-radius:6px;padding:4px 9px;margin:2px;}
+.book-lesson :is(p,dd,li) {max-inline-size:72ch;}
+.book-lesson pre {max-width:100%;overflow:auto;white-space:pre;}
+.reader-lab {min-width:0; margin:18px 0 4px; padding:12px clamp(8px,2vw,20px); border:1px solid #a6c3bd;border-radius:8px;}
+.reader-lab legend {font-weight:700;}
+.reader-lab input {width:5rem;}
+.reader-lab table {border-spacing:3px; font-variant-numeric:tabular-nums; width:100%;}
+.reader-lab caption {text-align:left;font-size:.9rem;}
+.reader-lab td {text-align:center;min-width:2em;background:#edf4f2;border:1px solid #bad0cc;border-radius:4px;}
+.reader-lab .sign-bit {background:#f7dfb3;color:#533713;}
+.review-panel {margin:16px 0;padding:12px 16px;border-left:3px solid #54917d;background:#f2f7f4;line-height:1.7;}
+.review-panel li {margin-block:8px;}
+.reader-focus :is(.sidebar,.topbar,.book-contents,.book-picker,.book-cover,.book-mobile-contents,footer,#show-menu) {display:none!important;}
+.reader-focus .book-layout {grid-template-columns:minmax(0,1fr);}
+.reader-focus .main {align-self:flex-start;margin-block:0;}
+@media screen and (min-width:721px) {
+  #hide-menu {display:block;align-self:flex-end;margin-bottom:10px;}
+  .menu-collapsed .sidebar {display:none;}
+  .menu-collapsed #show-menu {display:inline-block;margin-bottom:12px;}
+}
+@media screen and (min-width:991px) {
+  body:not(.reader-focus) .book-layout {grid-template-columns:minmax(155px,215px) minmax(0,1fr);}
+  .reader-focus .book-layout {grid-template-columns:minmax(0,1fr);}
+  body.contents-collapsed .book-layout {grid-template-columns:minmax(0,1fr);}
+  .contents-collapsed .book-contents {display:none;}
+  #hide-contents,.contents-collapsed:not(.reader-focus) #show-contents {display:block;margin:0 8px 12px;}
+}
+@media print {.reader-toolbar,.reader-actions,.section-jumps,.menu-control {display:none!important;}}
 .book-picker { display:flex; flex-wrap:wrap; align-items:end; gap:8px 16px; margin-bottom:12px; }
 .book-picker label { display:grid; gap:3px; color:#365055; font-size:.82rem; font-weight:650; max-width:100%; }
+.book-picker label {min-width:0;grid-template-columns:minmax(0,1fr);}
+.book-picker select {min-width:0;}
 .book-picker select { max-width:100%; min-height:42px; padding:6px 10px; background:white; border:1px solid #bdccca; border-radius:7px; color:#203b40; font-size:.95rem; }
 .book-term-index { border:1px solid #c6d9d1; padding:12px 16px; border-radius:8px; }
 .book-term-index summary { cursor:pointer; color:#255d4f; font-weight:650; }

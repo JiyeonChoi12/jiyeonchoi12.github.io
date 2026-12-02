@@ -31,7 +31,7 @@ export function correctPaperChoice(q, choice) {
   return q.noAnswer ? Number.isInteger(choice) && choice >= 0 && choice < 4 : q.answers.includes(choice + 1);
 }
 
-export function paperCard(q, attempt, saved, wrong) {
+export function paperCard(q, attempt, saved, wrong, review='') {
   const p=q.paper;
   const choices = ['①','②','③','④'];
   const buttons=choices.map((label,i)=>{
@@ -52,7 +52,7 @@ export function paperCard(q, attempt, saved, wrong) {
     esc(q.subject_label)+'</span><span>'+esc(paperLabel(p))+'</span><button class="bookmark-toggle '+(saved?'saved':'')+
     '" data-bookmark-id="'+q.id+'" aria-label="북마크 저장 또는 해제">'+(saved?'★':'☆')+'</button></div><h3>'+q.number+
     '번</h3><div data-paper-fragment="'+q.id+'"></div><details class="original"><summary>전체 지문 · 시험지 원문 보기</summary>'+pageViewer(p,q.page)+'</details><div class="number-choices">'+buttons+
-    '</div>'+note+'<div class="question-actions">'+(attempt?'<button class="btn secondary small" data-retry-id="'+q.id+
+    '</div>'+note+review+'<div class="question-actions">'+(attempt?'<button class="btn secondary small" data-retry-id="'+q.id+
     '">다시 풀기</button>':'')+(wrong?'<button class="btn secondary small" data-clear-wrong="'+q.id+
     '">오답노트에서 해제</button>':'')+'</div><div class="question-source"><a href="'+esc(p.source_page)+
     '" target="_blank" rel="noopener">시험 출처</a> · <a href="'+esc(p.source_url)+
